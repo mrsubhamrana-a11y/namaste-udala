@@ -156,6 +156,13 @@
   .area-hdr { font-size: 11px; font-weight: 800; color: var(--o); background: #fdf2f8; border: 1px solid #fbcfe8; padding: 5px 10px; border-radius: 10px; margin: 10px 0 6px; display: flex; justify-content: space-between; }
   [data-theme=dark] .area-hdr { background: #3b1025; color: #f9a8d4; border-color: #831843; }
 
+    @keyframes spinSlow { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+  @keyframes popIn { 0% { transform: scale(.88); opacity: 0; } 100% { transform: scale(1); opacity: 1; } }
+  .pay-wait-card { background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%); border: 2px solid #f59e0b; color: #78350f; text-align: center; padding: 22px 16px; }
+  [data-theme=dark] .pay-wait-card { background: #2d220a; color: #fde68a; border-color: #d97706; }
+  .pay-ok-card { background: linear-gradient(135deg, #065f46 0%, #16a34a 100%); color: #fff; text-align: center; padding: 24px 16px; animation: popIn .3s ease-out; border: 0; }
+  .pay-spin { display: inline-block; font-size: 38px; animation: spinSlow 2.4s linear infinite; margin-bottom: 8px; }
+  .pay-check { width: 64px; height: 64px; border-radius: 50%; background: rgba(255,255,255,.22); display: grid; place-items: center; font-size: 34px; margin: 0 auto 10px; box-shadow: 0 0 0 8px rgba(255,255,255,.12); }
   @keyframes pulseRing { 0%,100% { box-shadow: 0 0 0 0 rgba(236,22,99,.45); } 50% { box-shadow: 0 0 0 8px rgba(251,191,36,.25); } }
   .ring-card { background: linear-gradient(135deg,#9f1239,#be123c); color:#fff; border: 2px solid #fbbf24; animation: pulseRing 2s infinite; }
 
@@ -480,7 +487,7 @@ function defaultState() {
     riderCashSettledByRider: { r1: 0, r2: 0, r3: 0, r4: 0, r5: 0, r6: 0, r7: 0, r8: 0, r9: 0, r10: 0 },
     riderAssignments: {},
     udhaarList: [],
-    auditLog: [{ t: nowTime(), m: "Namaste Udala v215 Master booted (Zero-Overwrite Sync)." }]
+    auditLog: [{ t: nowTime(), m: "Namaste Udala v216 Master booted (Zero-Overwrite Sync)." }]
   };
 }
 
@@ -600,6 +607,9 @@ let PROOF_DATA_URL = "";
 let PENDING_PHOTO_TARGET = null;
 let USER_GPS = { lat: null, lng: null, acc: null, status: "GPS capture zaroori hai", ok: false };
 let RIDER_WATCH_ID = null;
+let ACTIVE_PAY_ORDER = null;
+let FAST_POLL_TIMER = null;
+const PAY_SUCCESS_CHIMED = {};
 
 const TF = {
   diet: "veg", days: 15, slot: "Lunch (12:30 PM)", spice: "Medium", health: "Regular Homestyle",
@@ -937,6 +947,90 @@ function viewCheckout() {
     </div>`;
 }
 
+function getPayOrderRecord(ref) {
+  if (!ref || !ref.id) return null;
+  if (ref.kind === "FOOD") return S.orders_food[ref.id] || null;
+  if (ref.kind === "KIRANA") return S.orders_kirana[ref.id] || null;
+  if (ref.kind === "TIFFIN") return S.subs_tiffin[ref.id] || null;
+  return null;
+}
+
+function isPayOrderVerified(ref, rec) {
+  if (!rec) return false;
+  if (ref.kind === "TIFFIN") return Boolean(rec.paid);
+  if (rec.payMode === "COD") return true;
+  return Boolean(rec.utrVerified);
+}
+
+function syncFastPayPoll() {
+  const rec = ACTIVE_PAY_ORDER ? getPayOrderRecord(ACTIVE_PAY_ORDER) : null;
+  const needFast = ROLE === "customer" && TAB === "payStatus" && rec && !isPayOrderVerified(ACTIVE_PAY_ORDER, rec) && rec.status !== "Cancelled";
+  if (needFast) {
+    if (!FAST_POLL_TIMER) {
+      FAST_POLL_TIMER = setInterval(() => pullRemoteState(), 3000);
+    }
+  } else if (FAST_POLL_TIMER) {
+    clearInterval(FAST_POLL_TIMER);
+    FAST_POLL_TIMER = null;
+  }
+}
+
+function viewPaymentStatus() {
+  const ref = ACTIVE_PAY_ORDER;
+  const rec = getPayOrderRecord(ref);
+  if (!rec) { TAB = "orders"; return viewOrders(); }
+  const isTiffin = ref.kind === "TIFFIN";
+  const isCod = !isTiffin && rec.payMode === "COD";
+  const verified = isPayOrderVerified(ref, rec);
+  const amt = isTiffin ? rec.price : rec.total;
+
+  if (verified) {
+    if (!PAY_SUCCESS_CHIMED[rec.id]) {
+      PAY_SUCCESS_CHIMED[rec.id] = true;
+      playOrderAlertSound();
+    }
+    return `
+      <div class="card pay-ok-card">
+        <div class="pay-check">✓</div>
+        <small style="letter-spacing:1.2px;font-weight:800;color:#d1fae5">${isCod ? "ORDER CONFIRMED · COD" : "UPI PAYMENT VERIFIED"}</small>
+        <h2 style="font-family:var(--serif);font-size:22px;margin:4px 0">${isCod ? "Order Placed Successfully!" : "Payment Successful! ✅"}</h2>
+        <p style="font-size:12px;opacity:.95">${isCod ? "Aapka order confirm ho gaya hai." : "Aapka UPI payment automatically verify ho gaya hai aur order kitchen/store ko bhej diya gaya hai."}</p>
+      </div>
+      <div class="card">
+        <h3>📄 Verified Order Receipt</h3>
+        <div class="row"><span>Order ID</span><b>${esc(rec.id)} (${esc(ref.kind)})</b></div>
+        <div class="row"><span>Amount</span><b style="font-family:var(--serif);font-size:18px;color:var(--g2)">${inr(amt)}</b></div>
+        <div class="row"><span>Payment Status</span><span class="pill p-green">${isCod ? "Cash on Delivery" : "✅ Verified & Paid"}</span></div>
+        ${rec.utr ? `<div class="row"><span>Verified Bank UTR</span><code>${esc(rec.utr)}</code></div>` : ""}
+        ${rec.deliveryOtp ? `<div class="row"><span>🔐 Delivery Handover PIN</span><b style="color:var(--o);font-size:15px">${esc(rec.deliveryOtp)}</b></div>` : ""}
+        <div style="margin-top:8px">${isTiffin ? renderTiffinTimeline(rec) : renderOrderTimeline(rec, ref.kind === "KIRANA")}</div>
+        <div class="btn-row" style="margin-top:12px">
+          <button class="btn o" data-act="setTab" data-v="${isTiffin ? "tiffin" : "orders"}">📦 Track Live Order</button>
+          ${!isTiffin ? `<button class="btn g" data-act="waOrder" data-k="${ref.kind}" data-id="${rec.id}">📲 WhatsApp</button>` : ""}
+        </div>
+      </div>`;
+  }
+
+  return `
+    <div class="card pay-wait-card">
+      <div class="pay-spin">⏳</div>
+      <h2 style="font-family:var(--serif);font-size:20px;margin-bottom:4px">Payment Verify Ho Raha Hai...</h2>
+      <p style="font-size:12px;font-weight:700">Kripya wait karein — jaise hi bank/UPI credit confirm hoga, yeh screen apne aap <b>✅ Payment Successful</b> dikhayegi.</p>
+      <div style="margin-top:10px;font-size:11px;font-weight:800;opacity:.85">🔄 Auto-checking live status every 3 seconds...</div>
+    </div>
+    <div class="card">
+      <h3>📋 Order Summary</h3>
+      <div class="row"><span>Order ID</span><b>${esc(rec.id)} (${esc(ref.kind)})</b></div>
+      <div class="row"><span>Amount</span><b>${inr(amt)}</b></div>
+      <div class="row"><span>Submitted UTR</span><code>${esc(rec.utr || "-")}</code></div>
+      <div class="row"><span>Status</span><span class="pill p-amber">⏳ Waiting for Bank Confirmation</span></div>
+      <div class="btn-row" style="margin-top:10px">
+        <button class="btn g sm" data-act="forcePullNow">🔄 Check Now</button>
+        <button class="btn w sm" data-act="setTab" data-v="${isTiffin ? "tiffin" : "orders"}">📦 My Orders</button>
+      </div>
+    </div>`;
+}
+
 function viewOrders() {
   const myPhone = ph(TF.phone);
   if (myPhone.length !== 10) {
@@ -957,6 +1051,8 @@ function viewOrders() {
             <div><b>[${o.kind}] ${esc(o.id)} · ${inr(o.total)}</b><div style="font-size:10.5px;color:var(--mu)">📅 ${esc(o.date)} · 🕒 ${esc(o.time)} · 📍 ${esc(o.area)}</div></div>
             <span class="pill ${o.status === "Delivered" ? "p-green" : o.status === "Cancelled" ? "p-red" : "p-amber"}">${esc(o.status)}</span>
           </div>
+          ${o.payMode === "UPI" && o.utrVerified ? `<div style="font-size:11px;background:#dcfce7;color:#166534;padding:5px 9px;border-radius:9px;font-weight:800;margin:5px 0">✅ Payment Verified & Successful${o.utr ? ` (UTR: ${esc(o.utr)})` : ""}</div>` : ""}
+          ${o.payMode === "UPI" && !o.utrVerified && o.status !== "Cancelled" ? `<div style="font-size:11px;background:#fef3c7;color:#92400e;padding:5px 9px;border-radius:9px;font-weight:800;margin:5px 0;display:flex;justify-content:space-between;align-items:center;gap:6px"><span>⏳ Payment Verify Ho Raha Hai...</span><button class="btn amb sm" style="padding:3px 9px;font-size:10px" data-act="openPayStatus" data-k="${o.kind}" data-id="${o.id}">Live Status</button></div>` : ""}
           ${renderOrderTimeline(o, o.kind === "KIRANA")}
           ${o.deliveryOtp && o.status !== "Delivered" && o.status !== "Cancelled" ? `<div style="font-size:11px;background:#fef3c7;color:#92400e;padding:4px 8px;border-radius:8px;font-weight:800;margin:5px 0">🔐 Delivery Handover PIN: <b>${esc(o.deliveryOtp)}</b></div>` : ""}
           ${o.cancelReason ? `<div style="font-size:11px;color:#dc2626;font-weight:800">Reason: ${esc(o.cancelReason)}</div>` : ""}
@@ -1425,6 +1521,7 @@ function render() {
   else if (ROLE === "vendor") $("#appMain").innerHTML = renderRingBanner() + viewVendor();
   else {
     if (TAB === "checkout" && CHECKOUT) $("#appMain").innerHTML = viewCheckout();
+    else if (TAB === "payStatus" && ACTIVE_PAY_ORDER) $("#appMain").innerHTML = viewPaymentStatus();
     else if (TAB === "tiffin") $("#appMain").innerHTML = viewTiffin();
     else if (TAB === "food") $("#appMain").innerHTML = viewFood();
     else if (TAB === "kirana") $("#appMain").innerHTML = viewKirana();
@@ -1432,6 +1529,7 @@ function render() {
     else $("#appMain").innerHTML = viewProfile();
   }
   syncLiveOrderRing();
+  syncFastPayPoll();
 
   let cbar = "";
   if (ROLE === "customer" && TAB === "food" && foodCartCount() > 0) {
@@ -1527,6 +1625,8 @@ function processQueuedPaymentAlerts() {
 
 /* ==================== ACTIONS ==================== */
 const ACT = {
+  forcePullNow: () => { pullRemoteState(); toast("🔄 Checking live payment status..."); },
+  openPayStatus: (v, k, id) => { ACTIVE_PAY_ORDER = { kind: k, id }; TAB = "payStatus"; render(); scrollTo({ top: 0, behavior: "smooth" }); },
   toggleTheme: () => { const d = document.documentElement.dataset.theme !== "dark"; document.documentElement.dataset.theme = d ? "dark" : ""; localStorage.setItem("nu_dark", d ? "1" : "0"); render(); },
   setTab: v => { TAB = v; SELECTED_REST_ID = null; render(); scrollTo({ top: 0, behavior: "smooth" }); },
   setOwnerTab: v => { OWNER_TAB = v; render(); },
@@ -1615,22 +1715,25 @@ const ACT = {
 
     if (CHECKOUT.kind === "TIFFIN") {
       const id = "TS-" + Math.floor(1000 + Math.random() * 9000);
-      const subObj = { id, ts: Date.now(), date: todayIso(), time: t, name: TF.name.trim(), phone: cleanPhone, area: TF.area, addr: TF.addr.trim(), diet: TF.diet, days: TF.days, remaining: TF.days, slot: TF.slot, spice: TF.spice, health: TF.health, price: CHECKOUT.total, paid: CHECKOUT.payMode === "UPI" ? 1 : 0, utr, proof: PROOF_DATA_URL || "", gps, skipToday: false, skipNextDay: false, vacationDays: 0, deliveredToday: false, dabbaBack: false, pendingDabbas: 0 };
+      const subObj = { id, ts: Date.now(), date: todayIso(), time: t, name: TF.name.trim(), phone: cleanPhone, area: TF.area, addr: TF.addr.trim(), diet: TF.diet, days: TF.days, remaining: TF.days, slot: TF.slot, spice: TF.spice, health: TF.health, price: CHECKOUT.total, payMode: CHECKOUT.payMode, paid: 0, utr, proof: PROOF_DATA_URL || "", gps, skipToday: false, skipNextDay: false, vacationDays: 0, deliveredToday: false, dabbaBack: false, pendingDabbas: 0 };
       S.subs_tiffin[id] = subObj;
+      ACTIVE_PAY_ORDER = { kind: "TIFFIN", id };
+      TAB = "payStatus";
       syncNode(`subs_tiffin/${id}`, subObj, "PUT", `New Tiffin ${id} by ${subObj.name}`);
-      TAB = "tiffin";
     } else if (CHECKOUT.kind === "FOOD") {
       const id = "FD-" + Math.floor(10000 + Math.random() * 90000);
       const ord = { id, ts: Date.now(), deliveryOtp: String(Math.floor(1000 + Math.random() * 9000)), date: todayIso(), time: t, name: TF.name.trim(), phone: cleanPhone, area: TF.area, addr: TF.addr.trim(), items: CHECKOUT.items, total: CHECKOUT.total, note: TF.note.trim(), delSlot, gps, payMode: CHECKOUT.payMode, utr, proof: PROOF_DATA_URL || "", utrVerified: false, status: "Placed", timelineLog: [{ s: "Placed", t, by: "Customer" }] };
       S.orders_food[id] = ord; FOOD_CART = {};
+      ACTIVE_PAY_ORDER = { kind: "FOOD", id };
+      TAB = "payStatus";
       syncNode(`orders_food/${id}`, ord, "PUT", `New Food Order ${id} (${inr(ord.total)})`);
-      TAB = "orders";
     } else {
       const id = "KR-" + Math.floor(10000 + Math.random() * 90000);
       const ord = { id, ts: Date.now(), deliveryOtp: String(Math.floor(1000 + Math.random() * 9000)), date: todayIso(), time: t, name: TF.name.trim(), phone: cleanPhone, area: TF.area, addr: TF.addr.trim(), items: CHECKOUT.items, sub: CHECKOUT.sub, deliveryFee: CHECKOUT.deliveryFee, total: CHECKOUT.total, note: TF.note.trim(), delSlot, gps, payMode: CHECKOUT.payMode, utr, proof: PROOF_DATA_URL || "", utrVerified: false, status: "Placed", timelineLog: [{ s: "Placed", t, by: "Customer" }] };
       S.orders_kirana[id] = ord; KIRANA_CART = {};
+      ACTIVE_PAY_ORDER = { kind: "KIRANA", id };
+      TAB = "payStatus";
       syncNode(`orders_kirana/${id}`, ord, "PUT", `New Sauda Order ${id} (${inr(ord.total)})`);
-      TAB = "orders";
     }
     CHECKOUT = null; PROOF_DATA_URL = ""; TF.note = "";
     playOrderAlertSound();
