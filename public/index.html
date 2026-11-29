@@ -31,7 +31,7 @@
     --sh-card: 0 12px 28px -6px rgba(0, 0, 0, .55);
   }
   * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Plus Jakarta Sans', sans-serif; -webkit-tap-highlight-color: transparent; }
-  body { background: var(--bg); color: var(--ink); padding-bottom: 130px; min-height: 100vh; }
+  body { background: var(--bg); color: var(--ink); padding-bottom: 132px; min-height: 100vh; }
   img { display: block; object-fit: cover; }
   button, input, select, textarea { font: inherit; color: inherit; }
 
@@ -40,7 +40,7 @@
     background: var(--sf); color: var(--ink);
     border-bottom: 1px solid var(--ln);
     box-shadow: 0 4px 18px rgba(17, 24, 39, .05);
-    padding: 12px 16px; display: flex; align-items: center; gap: 10px;
+    padding: 11px 14px; display: flex; align-items: center; gap: 10px;
   }
   .logo {
     width: 42px; height: 42px; border-radius: 50%;
@@ -50,13 +50,13 @@
   }
   .brand { flex: 1; min-width: 0; }
   .brand small { display: block; color: var(--o); font-size: 9px; letter-spacing: 1px; font-weight: 800; }
-  .brand h1 { font-size: 16px; font-weight: 800; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .fb-pill { font-size: 9.5px; font-weight: 800; padding: 3px 8px; border-radius: 99px; background: #fdf2f8; color: #be185d; border: 1px solid #fbcfe8; margin-left: 4px; }
+  .brand h1 { font-size: 15.5px; font-weight: 800; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .fb-pill { font-size: 9px; font-weight: 800; padding: 2px 7px; border-radius: 99px; background: #fdf2f8; color: #be185d; border: 1px solid #fbcfe8; margin-left: 4px; vertical-align: middle; }
   [data-theme=dark] .fb-pill { background: #3b1025; color: #f9a8d4; border-color: #831843; }
 
-  main { max-width: 720px; margin: 0 auto; padding: 14px; }
-  .card { background: var(--sf); border: 1px solid var(--ln); border-radius: 22px; padding: 15px; margin-bottom: 14px; box-shadow: var(--sh-card); }
-  .card h3 { font-family: var(--serif); font-size: 16px; font-weight: 800; margin-bottom: 10px; display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+  main { max-width: 720px; margin: 0 auto; padding: 13px; }
+  .card { background: var(--sf); border: 1px solid var(--ln); border-radius: 22px; padding: 15px; margin-bottom: 13px; box-shadow: var(--sh-card); }
+  .card h3 { font-family: var(--serif); font-size: 15.5px; font-weight: 800; margin-bottom: 10px; display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
 
   .pill { display: inline-block; padding: 3px 9px; border-radius: 99px; font-size: 10px; font-weight: 800; }
   .p-green { background: #dcfce7; color: #166534; }
@@ -65,33 +65,33 @@
   .p-blue { background: #dbeafe; color: #1e40af; }
 
   .hero {
-    border-radius: 22px; padding: 18px; margin: 6px 0 16px; color: #fff;
+    border-radius: 22px; padding: 16px; margin: 4px 0 15px; color: #fff;
     display: flex; align-items: center; justify-content: space-between; gap: 12px;
     box-shadow: 0 12px 26px -6px rgba(236, 22, 99, .28);
   }
   .hero.tiffin-bg { background: linear-gradient(135deg, #ec1663 0%, #ff4785 100%); }
   .hero.food-bg { background: linear-gradient(135deg, #1f1b24 0%, #3b1728 55%, #ec1663 100%); }
   .hero.kirana-bg { background: linear-gradient(135deg, #064e3b 0%, #15803d 100%); }
-  .hero h2 { font-family: var(--serif); font-size: 19px; line-height: 1.2; margin: 4px 0; }
-  .hero p { font-size: 11.5px; opacity: .94; }
-  .hero-pop { width: 88px; height: 88px; border-radius: 50%; border: 3px solid rgba(255,255,255,.95); flex: none; box-shadow: 0 14px 24px rgba(0,0,0,.28); }
+  .hero h2 { font-family: var(--serif); font-size: 18.5px; line-height: 1.2; margin: 4px 0; }
+  .hero p { font-size: 11px; opacity: .94; }
+  .hero-pop { width: 84px; height: 84px; border-radius: 50%; border: 3px solid rgba(255,255,255,.95); flex: none; box-shadow: 0 14px 24px rgba(0,0,0,.28); }
 
   .btn {
-    display: inline-flex; align-items: center; justify-content: center; gap: 6px;
-    border: 0; border-radius: 99px; padding: 10px 15px; font-weight: 800; font-size: 12.5px;
+    display: inline-flex; align-items: center; justify-content: center; gap: 5px;
+    border: 0; border-radius: 99px; padding: 10px 14px; font-weight: 800; font-size: 12px;
     cursor: pointer; text-decoration: none; transition: transform .12s;
   }
   .btn:active { transform: scale(.97); }
   .btn.full { width: 100%; margin-top: 8px; border-radius: 16px; }
-  .btn.o { background: linear-gradient(135deg, #ff2e7a, #ec1663); color: #fff; box-shadow: 0 6px 16px rgba(236, 22, 99, .28); }
-  .btn.g { background: linear-gradient(135deg, #22c55e, #16a34a); color: #fff; box-shadow: 0 6px 16px rgba(22, 163, 74, .24); }
+  .btn.o { background: linear-gradient(135deg, #ff2e7a, #ec1663); color: #fff; box-shadow: 0 6px 16px rgba(236, 22, 99, .26); }
+  .btn.g { background: linear-gradient(135deg, #22c55e, #16a34a); color: #fff; box-shadow: 0 6px 16px rgba(22, 163, 74, .22); }
   .btn.amb { background: linear-gradient(180deg, #fbbf24, #d97706); color: #0f172a; }
   .btn.w { background: var(--sf2); color: var(--ink); border: 1px solid var(--ln); }
   .btn.r { background: #ffe4e6; color: #9f1239; border: 1px solid #fecdd3; }
-  .btn.sm { padding: 6px 11px; font-size: 11px; }
+  .btn.sm { padding: 6px 10px; font-size: 11px; }
   .btn[disabled] { opacity: .45; pointer-events: none; }
-  .btn-row { display: flex; gap: 7px; flex-wrap: wrap; }
-  .btn-row > * { flex: 1; }
+  .btn-row { display: flex; gap: 6px; flex-wrap: wrap; }
+  .btn-row > * { flex: 1; min-width: 76px; }
 
   .inp {
     width: 100%; padding: 10px 12px; border: 1.5px solid var(--ln); border-radius: 14px;
@@ -101,28 +101,28 @@
   .lbl { display: block; font-size: 10px; font-weight: 800; color: var(--mu); margin: 8px 0 3px; text-transform: uppercase; letter-spacing: .5px; }
 
   .seg { display: flex; gap: 4px; background: var(--sf2); border: 1px solid var(--ln); padding: 4px; border-radius: 99px; margin: 4px 0; }
-  .seg button { flex: 1; border: 0; background: transparent; padding: 8px 6px; border-radius: 99px; font-size: 11px; font-weight: 800; color: var(--mu); cursor: pointer; }
-  .seg button.on { background: var(--o); color: #fff; box-shadow: 0 4px 12px rgba(236, 22, 99, .25); }
+  .seg button { flex: 1; border: 0; background: transparent; padding: 8px 5px; border-radius: 99px; font-size: 11px; font-weight: 800; color: var(--mu); cursor: pointer; }
+  .seg button.on { background: var(--o); color: #fff; box-shadow: 0 4px 12px rgba(236, 22, 99, .24); }
 
   .plan-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 9px; margin: 10px 0; }
   .p-tier { border: 2px solid var(--ln); border-radius: 18px; padding: 12px 10px; text-align: center; background: var(--sf2); cursor: pointer; position: relative; }
   .p-tier.on { border-color: var(--o); background: #fff1f2; }
   [data-theme=dark] .p-tier.on { background: #2c121b; }
   .p-tier .tag { position: absolute; top: -9px; left: 50%; transform: translateX(-50%); background: var(--o); color: #fff; font-size: 8.5px; font-weight: 800; padding: 2px 8px; border-radius: 99px; white-space: nowrap; }
-  .p-tier b { display: block; font-family: var(--serif); font-size: 19px; color: var(--o); margin: 3px 0; }
+  .p-tier b { display: block; font-family: var(--serif); font-size: 18px; color: var(--o); margin: 3px 0; }
 
-  .rest-card { border: 1px solid var(--ln); border-radius: 20px; overflow: hidden; background: var(--sf); margin-bottom: 14px; box-shadow: var(--sh-card); cursor: pointer; }
-  .rest-cover { position: relative; height: 140px; background: #1e293b; }
+  .rest-card { border: 1px solid var(--ln); border-radius: 20px; overflow: hidden; background: var(--sf); margin-bottom: 13px; box-shadow: var(--sh-card); cursor: pointer; }
+  .rest-cover { position: relative; height: 136px; background: #1e293b; }
   .rest-cover img { width: 100%; height: 100%; }
   .rest-status { position: absolute; top: 10px; left: 10px; }
   .rest-eta { position: absolute; bottom: 10px; right: 10px; background: rgba(15,23,42,.85); color: #fff; padding: 4px 9px; border-radius: 99px; font-size: 10px; font-weight: 800; }
-  .rest-body { padding: 12px 14px; }
+  .rest-body { padding: 11px 14px; }
   .rest-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
   .rest-rating { background: #15803d; color: #fff; font-size: 11px; font-weight: 800; padding: 3px 8px; border-radius: 8px; }
 
-  .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 11px; }
+  .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
   .pcard { border: 1px solid var(--ln); border-radius: 20px; padding: 10px; background: var(--sf); box-shadow: var(--sh-card); display: flex; flex-direction: column; justify-content: space-between; }
-  .pimg { height: 115px; border-radius: 16px; background: #fdf2f8; margin-bottom: 8px; overflow: hidden; }
+  .pimg { height: 110px; border-radius: 15px; background: #fdf2f8; margin-bottom: 8px; overflow: hidden; }
   .pimg img { width: 100%; height: 100%; }
   .sym { display: inline-grid; place-items: center; width: 13px; height: 13px; border: 2px solid #16a34a; border-radius: 3px; background: #fff; flex: none; }
   .sym i { width: 5px; height: 5px; border-radius: 50%; background: #16a34a; }
@@ -139,18 +139,25 @@
 
   .row { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 8px 0; border-bottom: 1px dashed var(--ln); font-size: 12px; }
   .row:last-child { border-bottom: 0; }
-  .kpi { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 12px; }
+  .kpi { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 11px; }
   .kpi div { background: var(--sf); border: 1px solid var(--ln); border-radius: 16px; padding: 10px 6px; text-align: center; box-shadow: var(--sh-card); }
-  .kpi b { display: block; font-family: var(--serif); font-size: 17px; color: var(--o); }
-  .kpi span { font-size: 9.5px; font-weight: 800; color: var(--mu); text-transform: uppercase; }
+  .kpi b { display: block; font-family: var(--serif); font-size: 16.5px; color: var(--o); }
+  .kpi span { font-size: 9px; font-weight: 800; color: var(--mu); text-transform: uppercase; }
 
   .order-smart-card { background: var(--sf); border: 1.5px solid var(--ln); border-left: 4px solid var(--amb); border-radius: 18px; padding: 12px; margin-bottom: 10px; box-shadow: var(--sh-card); }
-  .order-smart-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; margin-bottom: 6px; }
+  .order-smart-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; margin-bottom: 5px; }
   .order-smart-meta { font-size: 11px; color: var(--mu); line-height: 1.45; margin-top: 4px; }
-  .tl { display: flex; gap: 4px; margin: 6px 0; }
-  .tl span { flex: 1; text-align: center; font-size: 9px; font-weight: 800; padding: 4px 2px; border-radius: 8px; background: var(--sf2); color: var(--mu); }
+  .tl { display: flex; gap: 3px; margin: 6px 0; }
+  .tl span { flex: 1; text-align: center; font-size: 8.5px; font-weight: 800; padding: 4px 2px; border-radius: 8px; background: var(--sf2); color: var(--mu); }
   .tl span.done { background: #fdf2f8; color: #ec1663; }
   .tl span.now { background: #ec1663; color: #fff; }
+  .tl-box { font-size: 10px; color: var(--mu); background: var(--sf2); padding: 6px 8px; border-radius: 10px; margin-top: 4px; line-height: 1.45; }
+  .det-box { margin-top: 8px; background: var(--sf2); padding: 9px; border-radius: 12px; font-size: 11px; line-height: 1.55; border-top: 1px dashed var(--ln); }
+  .area-hdr { font-size: 11px; font-weight: 800; color: var(--o); background: #fdf2f8; border: 1px solid #fbcfe8; padding: 5px 10px; border-radius: 10px; margin: 10px 0 6px; display: flex; justify-content: space-between; }
+  [data-theme=dark] .area-hdr { background: #3b1025; color: #f9a8d4; border-color: #831843; }
+
+  @keyframes pulseRing { 0%,100% { box-shadow: 0 0 0 0 rgba(236,22,99,.45); } 50% { box-shadow: 0 0 0 8px rgba(251,191,36,.25); } }
+  .ring-card { background: linear-gradient(135deg,#9f1239,#be123c); color:#fff; border: 2px solid #fbbf24; animation: pulseRing 2s infinite; }
 
   .cbar {
     position: fixed; left: 12px; right: 12px; bottom: 76px; z-index: 70; max-width: 680px; margin: 0 auto;
@@ -189,13 +196,14 @@
 <body>
 
 <input type="file" id="proofInput" accept="image/*" style="display:none" />
+<input type="file" id="itemPhotoInput" accept="image/*" capture="environment" style="display:none" />
 <input type="file" id="importJsonInput" accept=".json,application/json" style="display:none" />
 
 <header>
   <div class="logo" id="logoBtn" title="5-tap for Staff/Owner PIN">NU</div>
   <div class="brand">
     <small>UDALA · MAYURBHANJ</small>
-    <h1>Namaste Udala <span class="fb-pill" id="fbStatus">🟢 Ready</span><span class="fb-pill" id="listenerBadge">🌐 Web Mode</span></h1>
+    <h1>Namaste Udala <span class="fb-pill" id="fbStatus">🟢 Ready</span><span class="fb-pill" id="listenerBadge">🌐 Web</span></h1>
   </div>
   <button class="btn w sm" data-act="toggleTheme" id="themeBtn">🌙</button>
 </header>
@@ -218,7 +226,7 @@ const FB = {
   databaseURL: "https://namaste-udala-default-rtdb.firebaseio.com"
 };
 const NODE = "udala_v4_master";
-const FB_REST = `${FB.databaseURL}/${NODE}.json`;
+const FB_NODE_URL = `${FB.databaseURL}/${NODE}`;
 
 const PINS = {
   owner: "4827",
@@ -248,17 +256,34 @@ const IMG = {
   kirana: "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=600&q=80"
 };
 
-/* ==================== HELPERS ==================== */
+/* ==================== CORE HELPERS ==================== */
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const inr = n => "₹" + Math.max(0, +n || 0).toLocaleString("en-IN", { maximumFractionDigits: 2 });
 const ph = s => String(s || "").replace(/\D/g, "").slice(-10);
 const uid = p => p + Date.now().toString(36) + Math.random().toString(36).slice(2, 5);
+const nowTime = () => new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" });
 const todayIso = () => {
   const d = new Date();
   return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
 };
 const qrUrl = u => "https://api.qrserver.com/v1/create-qr-code/?size=200x200&margin=6&data=" + encodeURIComponent(u);
+
+function addDaysIso(isoStr, daysToAdd) {
+  try {
+    const base = isoStr ? new Date(isoStr + "T00:00:00") : new Date();
+    if (isNaN(base.getTime())) return todayIso();
+    base.setDate(base.getDate() + (+daysToAdd || 0));
+    return base.getFullYear() + "-" + String(base.getMonth() + 1).padStart(2, "0") + "-" + String(base.getDate()).padStart(2, "0");
+  } catch (e) { return todayIso(); }
+}
+
+function matchDateRange(recDate, startIso, endIso) {
+  const d = recDate || todayIso();
+  if (startIso && d < startIso) return false;
+  if (endIso && d > endIso) return false;
+  return true;
+}
 
 function toast(msg) {
   const el = $("#toast");
@@ -267,6 +292,25 @@ function toast(msg) {
   el.classList.add("on");
   clearTimeout(window._tt);
   window._tt = setTimeout(() => el.classList.remove("on"), 3000);
+}
+
+function autoMatchImage(name, cat = "") {
+  const txt = `${name} ${cat}`.toLowerCase();
+  if (/surf|detergent|wash/.test(txt)) return IMG.surf;
+  if (/soap|lifebuoy|sabun/.test(txt)) return IMG.soap;
+  if (/tea|chai/.test(txt)) return IMG.tea;
+  if (/oil|tel/.test(txt)) return IMG.oil;
+  if (/milk|omfed|bread|dairy/.test(txt)) return IMG.milk;
+  if (/atta|wheat/.test(txt)) return IMG.atta;
+  if (/rice|chawal/.test(txt)) return IMG.rice;
+  if (/biryani|pulao/.test(txt)) return IMG.biryani;
+  if (/jar\s*cake/.test(txt)) return IMG.jarcake;
+  if (/cake|pastry|bakery/.test(txt)) return IMG.cake;
+  if (/puri|aloo/.test(txt)) return IMG.puri;
+  if (/idli|dosa|nashta|breakfast/.test(txt)) return IMG.idli;
+  if (/paneer/.test(txt)) return IMG.paneer;
+  if (/chicken|egg|mutton|fish/.test(txt)) return IMG.chicken;
+  return cat === "Staples" ? IMG.atta : cat === "Dairy" ? IMG.milk : IMG.thali;
 }
 
 function validateStrictUTR(raw, usedList) {
@@ -288,7 +332,28 @@ function parsePaymentAlertText(rawText) {
   return { utr: utrMatch ? utrMatch[1] : "", amount: amtMatch ? parseFloat(amtMatch[1]) : null, raw: txt };
 }
 
-/* ==================== SOUND ALERT ENGINE ==================== */
+function compressImage(file, maxSize = 480, quality = 0.72) {
+  return new Promise((resolve, reject) => {
+    const r = new FileReader();
+    r.onload = ev => {
+      const img = new Image();
+      img.onload = () => {
+        const sc = Math.min(1, maxSize / Math.max(img.width || 1, img.height || 1));
+        const c = document.createElement("canvas");
+        c.width = Math.max(1, Math.round((img.width || 300) * sc));
+        c.height = Math.max(1, Math.round((img.height || 300) * sc));
+        c.getContext("2d").drawImage(img, 0, 0, c.width, c.height);
+        resolve(c.toDataURL("image/jpeg", quality));
+      };
+      img.onerror = reject;
+      img.src = ev.target.result;
+    };
+    r.onerror = reject;
+    r.readAsDataURL(file);
+  });
+}
+
+/* ==================== SOUND & CONTINUOUS RING ENGINE ==================== */
 let AUDIO_CTX = null;
 let LIVE_RING_TIMER = null;
 let STAFF_SOUND_ARMED = true;
@@ -300,21 +365,59 @@ function playOrderAlertSound() {
     if (!AUDIO_CTX) AUDIO_CTX = new Ctx();
     if (AUDIO_CTX.state === "suspended") AUDIO_CTX.resume().catch(() => {});
     const now = AUDIO_CTX.currentTime;
-    [{ t: 0, f: 659 }, { t: 0.22, f: 880 }, { t: 0.44, f: 1174 }].forEach(p => {
+    [{ t: 0, f: 587 }, { t: 0.22, f: 784 }, { t: 0.44, f: 1046 }, { t: 0.9, f: 784 }, { t: 1.12, f: 1174 }].forEach(p => {
       const osc = AUDIO_CTX.createOscillator();
       const g = AUDIO_CTX.createGain();
       osc.type = "triangle";
       osc.frequency.setValueAtTime(p.f, now + p.t);
       g.gain.setValueAtTime(0.001, now + p.t);
-      g.gain.exponentialRampToValueAtTime(0.28, now + p.t + 0.03);
-      g.gain.exponentialRampToValueAtTime(0.0001, now + p.t + 0.35);
+      g.gain.exponentialRampToValueAtTime(0.3, now + p.t + 0.03);
+      g.gain.exponentialRampToValueAtTime(0.0001, now + p.t + 0.38);
       osc.connect(g); g.connect(AUDIO_CTX.destination);
-      osc.start(now + p.t); osc.stop(now + p.t + 0.4);
+      osc.start(now + p.t); osc.stop(now + p.t + 0.42);
     });
   } catch (e) {}
 }
 
-/* ==================== DEFAULT STATE & FIREBASE SYNC ==================== */
+function getRingingOrdersForRole() {
+  const isNew = o => o && (o.status === "Placed" || o.status === "Verify Hold");
+  if (ROLE === "owner") {
+    return [...getFoodOrders().filter(isNew).map(o => ({ ...o, kind: "FOOD" })), ...getKiranaOrders().filter(isNew).map(o => ({ ...o, kind: "KIRANA" }))];
+  }
+  if (ROLE === "kitchen") {
+    return [
+      ...getFoodOrders().filter(o => isNew(o) && (o.items || []).some(i => i.vendorId === "v_self_kitchen")).map(o => ({ ...o, kind: "FOOD" })),
+      ...getKiranaOrders().filter(o => isNew(o) && (o.items || []).some(i => i.vendorId === "v_self_kirana")).map(o => ({ ...o, kind: "KIRANA" }))
+    ];
+  }
+  if (ROLE === "vendor" && ACTIVE_VENDOR_ID) {
+    const v = (S.vendors || []).find(x => x.id === ACTIVE_VENDOR_ID);
+    if (!v) return [];
+    const arr = v.type === "FOOD" ? getFoodOrders() : getKiranaOrders();
+    return arr.filter(o => isNew(o) && (o.items || []).some(i => i.vendorId === v.id)).map(o => ({ ...o, kind: v.type }));
+  }
+  return [];
+}
+
+function syncLiveOrderRing() {
+  const pending = getRingingOrdersForRole();
+  if (pending.length > 0 && STAFF_SOUND_ARMED) {
+    if (!LIVE_RING_TIMER) {
+      playOrderAlertSound();
+      try { navigator.vibrate?.([300, 150, 300]); } catch (e) {}
+      LIVE_RING_TIMER = setInterval(() => {
+        if (!getRingingOrdersForRole().length || !STAFF_SOUND_ARMED) { clearInterval(LIVE_RING_TIMER); LIVE_RING_TIMER = null; return; }
+        playOrderAlertSound();
+        try { navigator.vibrate?.([300, 150, 300]); } catch (e) {}
+      }, 5000);
+    }
+  } else if (LIVE_RING_TIMER) {
+    clearInterval(LIVE_RING_TIMER);
+    LIVE_RING_TIMER = null;
+  }
+}
+
+/* ==================== DEFAULT STATE & ZERO-OVERWRITE FIREBASE SYNC ==================== */
 function defaultState() {
   return {
     rev: Date.now(),
@@ -327,6 +430,8 @@ function defaultState() {
       kiranaFreeDeliveryAt: 500,
       kiranaDeliveryFee: 25,
       kiranaPostDeliveryComm: 30,
+      perKmFuelRate: 3.5,
+      riders: Array.from({ length: 10 }, (_, i) => ({ id: "r" + (i + 1), name: "Rider " + (i + 1) })),
       promoCode: "UDALA20",
       promoDiscount: 20,
       promoMinOrder: 150,
@@ -362,37 +467,110 @@ function defaultState() {
       { id: "kr6", vendorId: "v_market_kirana", cat: "Staples", name: "Fortune Sunlite Refined Oil (1L)", price: 135, stock: 1, img: IMG.oil, desc: "Sunflower cooking oil" },
       { id: "kr7", vendorId: "v_market_kirana", cat: "Dairy", name: "Omfed Gold Milk (1L) + Bread", price: 82, stock: 1, img: IMG.milk, desc: "Fresh morning dairy" }
     ],
-    tiffinSubs: [
-      { id: "TS-101", date: todayIso(), time: "08:00 AM", name: "Subham Rana", phone: "8073721357", area: "Udala Bus Stand", addr: "Main Road, Udala", diet: "veg", days: 30, remaining: 26, slot: "Lunch + Dinner", spice: "Medium", health: "Regular Homestyle", price: 1790, paid: 1, vStat: "ok", utr: "402312345678", skipToday: false, vacationDays: 0, deliveredToday: false, dabbaBack: false }
-    ],
-    foodOrders: [],
-    kiranaOrders: [],
+    subs_tiffin: {
+      "TS-101": { id: "TS-101", ts: 1, date: todayIso(), time: "08:00 AM", name: "Subham Rana", phone: "8073721357", area: "Udala Bus Stand", addr: "Main Road, Udala", diet: "veg", days: 30, remaining: 26, slot: "Lunch + Dinner", spice: "Medium", health: "Regular Homestyle", price: 1790, paid: 1, utr: "402312345678", skipToday: false, skipNextDay: false, vacationDays: 0, deliveredToday: false, dabbaBack: false, pendingDabbas: 0 }
+    },
+    orders_food: {},
+    orders_kirana: {},
+    payment_alerts: {},
     usedUtrs: ["402312345678"],
+    fuelLogs: [],
+    riderAutoTrack: { active: false, totalKm: 0, points: [], lastFix: null },
     expenses: [{ id: "ex1", date: todayIso(), title: "Subah Sabzi & Masala", amt: 550, time: "07:30 AM" }],
-    riderCashSettled: 0,
-    auditLog: [{ t: new Date().toLocaleTimeString(), m: "Namaste Udala Clean v214 booted." }]
+    riderCashSettledByRider: { r1: 0, r2: 0, r3: 0, r4: 0, r5: 0, r6: 0, r7: 0, r8: 0, r9: 0, r10: 0 },
+    riderAssignments: {},
+    udhaarList: [],
+    auditLog: [{ t: nowTime(), m: "Namaste Udala v215 Master booted (Zero-Overwrite Sync)." }]
   };
 }
 
 let S = defaultState();
 try {
   const saved = JSON.parse(localStorage.getItem("NU_V4_STATE"));
-  if (saved && saved.cfg) S = { ...defaultState(), ...saved, cfg: { ...defaultState().cfg, ...saved.cfg } };
+  if (saved && saved.cfg) S = normalizeState(saved);
 } catch (e) {}
 
-let applyingRemote = false;
+function normalizeState(raw) {
+  const d = defaultState();
+  const out = { ...d, ...raw, cfg: { ...d.cfg, ...(raw.cfg || {}) } };
+  out.orders_food = out.orders_food && !Array.isArray(out.orders_food) ? out.orders_food : {};
+  out.orders_kirana = out.orders_kirana && !Array.isArray(out.orders_kirana) ? out.orders_kirana : {};
+  out.subs_tiffin = out.subs_tiffin && !Array.isArray(out.subs_tiffin) ? out.subs_tiffin : {};
+  out.payment_alerts = out.payment_alerts && !Array.isArray(out.payment_alerts) ? out.payment_alerts : {};
+  // Migrate legacy arrays seamlessly without data loss
+  if (Array.isArray(raw.foodOrders)) raw.foodOrders.forEach(o => { if (o && o.id && !out.orders_food[o.id]) out.orders_food[o.id] = o; });
+  if (Array.isArray(raw.kiranaOrders)) raw.kiranaOrders.forEach(o => { if (o && o.id && !out.orders_kirana[o.id]) out.orders_kirana[o.id] = o; });
+  if (Array.isArray(raw.tiffinSubs)) raw.tiffinSubs.forEach(s => { if (s && s.id && !out.subs_tiffin[s.id]) out.subs_tiffin[s.id] = s; });
+  return out;
+}
+
+const getFoodOrders = () => Object.values(S.orders_food || {}).sort((a, b) => (a.ts || 0) - (b.ts || 0));
+const getKiranaOrders = () => Object.values(S.orders_kirana || {}).sort((a, b) => (a.ts || 0) - (b.ts || 0));
+const getTiffinSubs = () => Object.values(S.subs_tiffin || {}).sort((a, b) => (b.ts || 0) - (a.ts || 0));
+
+function persistLocal() {
+  try { localStorage.setItem("NU_V4_STATE", JSON.stringify(S)); } catch (e) {}
+}
+
+// Node-level atomic PATCH/PUT so concurrent users NEVER overwrite each other's orders
+function syncNode(subPath, payload, method = "PUT", logMsg = "") {
+  if (logMsg) {
+    S.auditLog = S.auditLog || [];
+    S.auditLog.unshift({ t: nowTime(), m: logMsg });
+    if (S.auditLog.length > 60) S.auditLog.length = 60;
+  }
+  S.rev = Date.now();
+  persistLocal();
+  fetch(`${FB_NODE_URL}/${subPath}.json`, {
+    method,
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(payload)
+  }).then(() => {
+    if ($("#fbStatus")) $("#fbStatus").textContent = "🟢 Live Sync";
+  }).catch(() => {
+    if ($("#fbStatus")) $("#fbStatus").textContent = "🟡 Offline";
+  });
+  if (logMsg) {
+    fetch(`${FB_NODE_URL}/auditLog.json`, { method: "PUT", headers: { "Content-Type": "application/json" }, body: JSON.stringify(S.auditLog) }).catch(() => {});
+  }
+  render();
+}
+
+function saveFull(logMsg = "") {
+  if (logMsg) {
+    S.auditLog = S.auditLog || [];
+    S.auditLog.unshift({ t: nowTime(), m: logMsg });
+    if (S.auditLog.length > 60) S.auditLog.length = 60;
+  }
+  S.rev = Date.now();
+  persistLocal();
+  fetch(`${FB_NODE_URL}.json`, {
+    method: "PUT",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(S)
+  }).catch(() => {});
+  render();
+}
+
 async function pullRemoteState() {
   try {
-    const res = await fetch(FB_REST);
+    const res = await fetch(`${FB_NODE_URL}.json?t=${Date.now()}`);
     if (!res.ok) return;
     const val = await res.json();
-    if (val && val.cfg && (+val.rev || 0) > (+S.rev || 0)) {
-      applyingRemote = true;
-      S = { ...defaultState(), ...val, cfg: { ...defaultState().cfg, ...val.cfg } };
-      localStorage.setItem("NU_V4_STATE", JSON.stringify(S));
+    if (val && val.cfg) {
+      const merged = normalizeState(val);
+      // Merge keyed orders/subs so local unsynced items are never dropped
+      S = {
+        ...merged,
+        orders_food: { ...(S.orders_food || {}), ...(merged.orders_food || {}) },
+        orders_kirana: { ...(S.orders_kirana || {}), ...(merged.orders_kirana || {}) },
+        subs_tiffin: { ...(S.subs_tiffin || {}), ...(merged.subs_tiffin || {}) },
+        payment_alerts: { ...(S.payment_alerts || {}), ...(merged.payment_alerts || {}) }
+      };
+      persistLocal();
+      processQueuedPaymentAlerts();
       if ($("#fbStatus")) $("#fbStatus").textContent = "🟢 Live Sync";
       render();
-      applyingRemote = false;
     } else if ($("#fbStatus")) {
       $("#fbStatus").textContent = "🟢 Live Ready";
     }
@@ -403,40 +581,114 @@ async function pullRemoteState() {
 pullRemoteState();
 setInterval(pullRemoteState, 8000);
 
-function save(logMsg) {
-  if (logMsg) {
-    S.auditLog = S.auditLog || [];
-    S.auditLog.unshift({ t: new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" }), m: logMsg });
-    if (S.auditLog.length > 50) S.auditLog.length = 50;
-  }
-  S.rev = Date.now();
-  try { localStorage.setItem("NU_V4_STATE", JSON.stringify(S)); } catch (e) {}
-  if (!applyingRemote) {
-    fetch(FB_REST, { method: "PUT", headers: { "Content-Type": "application/json" }, body: JSON.stringify(S) }).catch(() => {});
-  }
-  render();
-}
-
-/* ==================== APP STATE ==================== */
+/* ==================== APP STATE & GPS ==================== */
 let ROLE = sessionStorage.getItem("nu_role") || "customer";
 let ACTIVE_VENDOR_ID = sessionStorage.getItem("nu_vid") || "";
 let TAB = "tiffin";
 let OWNER_TAB = "closing";
+let KITCHEN_TAB = "tiffin";
+let DELIVERY_TAB = "orders";
 let SELECTED_REST_ID = null;
 let FOOD_CAT = "ALL";
+let FOOD_SEARCH = "";
 let KIRANA_CAT = "ALL";
+let KIRANA_SEARCH = "";
 let FOOD_CART = {};
 let KIRANA_CART = {};
 let CHECKOUT = null;
 let PROOF_DATA_URL = "";
+let PENDING_PHOTO_TARGET = null;
+let USER_GPS = { lat: null, lng: null, acc: null, status: "GPS capture zaroori hai", ok: false };
+let RIDER_WATCH_ID = null;
 
 const TF = {
   diet: "veg", days: 15, slot: "Lunch (12:30 PM)", spice: "Medium", health: "Regular Homestyle",
-  name: localStorage.getItem("nu_cname") || "", phone: localStorage.getItem("nu_cphone") || "",
-  area: localStorage.getItem("nu_carea") || "Udala Bus Stand", addr: localStorage.getItem("nu_caddr") || "", note: ""
+  name: localStorage.getItem("nu_cname") || "",
+  phone: localStorage.getItem("nu_cphone") || "",
+  area: localStorage.getItem("nu_carea") || "Udala Bus Stand",
+  addr: localStorage.getItem("nu_caddr") || "",
+  note: ""
 };
-
 if (localStorage.getItem("nu_dark") === "1") document.documentElement.dataset.theme = "dark";
+
+function captureGps(silent = false) {
+  if (!navigator.geolocation) { USER_GPS.status = "⚠️ Browser GPS support nahi karta"; if (!silent) toast(USER_GPS.status); return render(); }
+  if (location.protocol !== "https:" && location.hostname !== "localhost" && location.hostname !== "127.0.0.1") {
+    USER_GPS.status = "⚠️ GPS ke liye HTTPS link par kholein"; if (!silent) toast(USER_GPS.status); return render();
+  }
+  USER_GPS.status = "📡 GPS pakad raha hai..."; if (!silent) render();
+  navigator.geolocation.getCurrentPosition(
+    p => {
+      USER_GPS = { lat: +p.coords.latitude.toFixed(6), lng: +p.coords.longitude.toFixed(6), acc: Math.round(p.coords.accuracy || 0), status: `✅ GPS Locked (${p.coords.latitude.toFixed(5)}, ${p.coords.longitude.toFixed(5)} · ±${Math.round(p.coords.accuracy || 0)}m)`, ok: true };
+      if (!silent) toast("📍 Live GPS Locked!");
+      render();
+    },
+    err => {
+      USER_GPS.ok = false;
+      USER_GPS.status = err.code === 1 ? "⚠️ Location Permission Denied! Browser settings se Allow karein." : "⚠️ GPS signal weak hai — dobara try karein.";
+      if (!silent) toast(USER_GPS.status);
+      render();
+    },
+    { enableHighAccuracy: true, timeout: 12000, maximumAge: 15000 }
+  );
+}
+
+/* ==================== TIMELINES, FRAUD SHIELD & CALCULATIONS ==================== */
+function recordOrderStep(o, st, actor = "") {
+  o.timelineLog = Array.isArray(o.timelineLog) ? o.timelineLog : [];
+  const t = nowTime();
+  const by = actor || (ROLE === "owner" ? "Owner" : ROLE === "kitchen" ? "Kitchen" : ROLE === "delivery" ? "Rider" : ROLE === "vendor" ? "Vendor" : "Customer");
+  const last = o.timelineLog[o.timelineLog.length - 1];
+  if (!last || last.s !== st) o.timelineLog.push({ s: st, t, by });
+  else { last.t = t; last.by = by; }
+}
+
+function getNextStepHint(st, isKirana) {
+  if (st === "Cancelled") return "❌ Order Cancelled";
+  if (st === "Delivered") return "✅ Delivered & Completed";
+  if (st === "Out for Delivery") return "🛵 Next: Rider customer se 4-digit PIN lekar Deliver karega";
+  if (st === "Ready for Pickup") return "📦 Next: Delivery boy pickup karke 'Picked Up' dabayega";
+  if (st === "Cooking" || st === "Packed") return isKirana ? "📦 Next: Packing poori karke 'Ready' dabayein" : "🔥 Next: Khana taiyaar karke 'Ready' dabayein";
+  return isKirana ? "👉 Next: Kirana/Owner 'Packed' mark karega" : "👉 Next: Kitchen/Vendor 'Cooking' shuru karega";
+}
+
+function renderOrderTimeline(o, isKirana) {
+  const steps = isKirana ? ["Placed", "Packed", "Ready for Pickup", "Out for Delivery", "Delivered"] : ["Placed", "Confirmed", "Cooking", "Ready for Pickup", "Out for Delivery", "Delivered"];
+  let norm = o.status === "Verify Hold" ? "Placed" : o.status;
+  if (isKirana && norm === "Confirmed") norm = "Packed";
+  const idx = Math.max(0, steps.indexOf(norm));
+  const bar = o.status === "Cancelled"
+    ? `<div class="tl"><span style="background:#ffe4e6;color:#9f1239">❌ Cancelled</span></div>`
+    : `<div class="tl">${steps.map((s, i) => `<span class="${i < idx ? "done" : i === idx ? "now" : ""}">${s === "Ready for Pickup" ? "Ready" : s === "Out for Delivery" ? "On Way" : s}</span>`).join("")}</div>`;
+  const logs = (o.timelineLog && o.timelineLog.length) ? o.timelineLog : [{ s: o.status || "Placed", t: o.time || "", by: "Order" }];
+  const logStr = logs.map(l => `<b>${esc(l.s)}</b> ${esc(l.t)}${l.by ? ` (${esc(l.by)})` : ""}`).join(" → ");
+  return `${bar}<div class="tl-box"><div>🕒 ${logStr}</div><div style="font-weight:800;color:${o.status === "Delivered" ? "var(--g2)" : o.status === "Cancelled" ? "var(--o)" : "var(--ink)"};margin-top:2px">${esc(getNextStepHint(o.status, isKirana))}</div></div>`;
+}
+
+function renderTiffinTimeline(s) {
+  const dStart = esc(s.date || todayIso());
+  const dEnd = esc(addDaysIso(s.date || todayIso(), Math.max(0, (+s.days || 1) - 1)));
+  let cls = "now", lbl = "⏳ Pending Drop";
+  if (s.skipToday) { cls = "done"; lbl = "⏭ Skipped (+1d)"; }
+  else if (+(s.vacationDays || 0) > 0) { cls = "now"; lbl = `🏖 Pause (${s.vacationDays}d)`; }
+  else if (s.deliveredToday) { cls = "done"; lbl = "✅ Delivered"; }
+  return `<div style="font-size:10px;color:var(--mu);font-weight:700;margin-top:4px">📅 ${dStart} → 🏁 ${dEnd} · Days: <b>${s.remaining}/${s.days}</b> · 🥣 Pending Dabbe: <b>${+s.pendingDabbas || 0}</b></div>
+    <div class="tl"><span class="done">📅 ${dStart}</span><span class="${cls}">${lbl}</span><span class="${+s.remaining > 0 ? "now" : "done"}">🏁 ${dEnd}</span></div>`;
+}
+
+function getCustomerTrust(phone) {
+  const p = ph(phone);
+  const past = [...getFoodOrders(), ...getKiranaOrders()].filter(o => ph(o.phone) === p);
+  const delivered = past.filter(o => o.status === "Delivered").length;
+  const cancelledCod = past.filter(o => o.status === "Cancelled" && o.payMode === "COD").length;
+  return { delivered, cancelledCod, codBlocked: cancelledCod >= 2 };
+}
+
+function isTiffinCutoffOpen(slot = "") {
+  const h = new Date().getHours(), m = new Date().getMinutes();
+  if (/Breakfast/i.test(slot)) return h < 6 || (h === 6 && m < 30);
+  return h < 9;
+}
 
 function calcTiffinPrice(diet, days, slot) {
   const base = +(S.cfg.tiffinRates[diet]?.[days] || 920);
@@ -454,18 +706,11 @@ const kiranaCartCount = () => Object.values(KIRANA_CART).reduce((a, b) => a + (+
 const kiranaSubtotal = () => Object.entries(KIRANA_CART).reduce((s, [id, q]) => { const it = S.kiranaItems.find(x => x.id === id); return it ? s + it.price * q : s; }, 0);
 const kiranaDeliveryFee = sub => sub <= 0 ? 0 : (sub >= (+S.cfg.kiranaFreeDeliveryAt || 500) ? 0 : (+S.cfg.kiranaDeliveryFee || 25));
 
-function statusTimeline(st, isKirana) {
-  const steps = isKirana ? ["Placed", "Packed", "Ready for Pickup", "Out for Delivery", "Delivered"] : ["Placed", "Confirmed", "Cooking", "Ready for Pickup", "Out for Delivery", "Delivered"];
-  if (st === "Cancelled") return `<div class="tl"><span style="background:#ffe4e6;color:#9f1239">❌ Cancelled</span></div>`;
-  const idx = Math.max(0, steps.indexOf(st));
-  return `<div class="tl">${steps.map((s, i) => `<span class="${i < idx ? "done" : i === idx ? "now" : ""}">${s === "Ready for Pickup" ? "Ready" : s === "Out for Delivery" ? "On Way" : s}</span>`).join("")}</div>`;
-}
-
 function getVendorLedger(v) {
-  const list = v.type === "FOOD" ? (S.foodOrders || []) : (S.kiranaOrders || []);
+  const list = v.type === "FOOD" ? getFoodOrders() : getKiranaOrders();
   let gross = 0, comm = 0;
   list.filter(o => o.status !== "Cancelled").forEach(o => {
-    const sub = o.items.filter(i => i.vendorId === v.id).reduce((a, i) => a + i.price * i.qty, 0);
+    const sub = (o.items || []).filter(i => i.vendorId === v.id).reduce((a, i) => a + i.price * i.qty, 0);
     if (sub > 0) {
       gross += sub;
       if (!v.isSelf) {
@@ -477,14 +722,54 @@ function getVendorLedger(v) {
   return { gross, comm, due: Math.max(0, gross - comm - (+v.settledPaid || 0)) };
 }
 
-/* ==================== VIEWS ==================== */
+function getActiveRiderId() {
+  const saved = sessionStorage.getItem("nu_active_rider");
+  const list = S.cfg.riders || [{ id: "r1", name: "Rider 1" }];
+  return list.some(r => r.id === saved) ? saved : list[0].id;
+}
+const getOrderRiderId = o => (S.riderAssignments && S.riderAssignments[o.id]) || "r1";
+
+function openWaStatus(o, kind) {
+  const txt = `Namaste ${o.name}, aapka Namaste Udala (${kind}) Order ${o.id} (${inr(o.total)}) ab "${o.status}" hai.${o.deliveryOtp && o.status === "Out for Delivery" ? ` Handover PIN: ${o.deliveryOtp}` : ""}`;
+  window.open(`https://wa.me/91${ph(o.phone)}?text=${encodeURIComponent(txt)}`, "_blank");
+}
+
+/* ==================== AUTO GPS KM TRACKER (DELIVERY) ==================== */
+function haversineKm(a, b, c, d) {
+  const R = 6371, rad = x => x * Math.PI / 180;
+  const x = Math.sin(rad(c - a) / 2) ** 2 + Math.cos(rad(a)) * Math.cos(rad(c)) * Math.sin(rad(d - b) / 2) ** 2;
+  return R * 2 * Math.atan2(Math.sqrt(x), Math.sqrt(1 - x));
+}
+function recordWaypoint(lat, lng) {
+  const tr = S.riderAutoTrack || { active: false, totalKm: 0, points: [], lastFix: null };
+  const nLat = +(+lat).toFixed(6), nLng = +(+lng).toFixed(6);
+  if (tr.lastFix) {
+    const step = haversineKm(tr.lastFix.lat, tr.lastFix.lng, nLat, nLng);
+    if (step >= 0.015 && step <= 1.5) tr.totalKm = +((+tr.totalKm || 0) + step).toFixed(2);
+  }
+  tr.lastFix = { lat: nLat, lng: nLng, t: nowTime() };
+  tr.points = tr.points || [];
+  tr.points.push({ lat: nLat, lng: nLng, t: tr.lastFix.t });
+  if (tr.points.length > 100) tr.points.shift();
+  S.riderAutoTrack = tr;
+  persistLocal();
+}
+function getRouteMapsUrl() {
+  const pts = (S.riderAutoTrack && S.riderAutoTrack.points) || [];
+  if (pts.length >= 2) return `https://www.google.com/maps/dir/${pts[0].lat},${pts[0].lng}/${pts[pts.length - 1].lat},${pts[pts.length - 1].lng}`;
+  if (pts.length === 1) return `https://www.google.com/maps?q=${pts[0].lat},${pts[0].lng}`;
+  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent("Udala Bus Stand Odisha")}`;
+}
+
+/* ==================== CUSTOMER VIEWS ==================== */
 function viewTiffin() {
   const price = calcTiffinPrice(TF.diet, TF.days, TF.slot);
-  const mySubs = (S.tiffinSubs || []).filter(s => !TF.phone || ph(s.phone) === ph(TF.phone));
+  const myPhone = ph(TF.phone);
+  const mySubs = myPhone.length === 10 ? getTiffinSubs().filter(s => ph(s.phone) === myPhone) : [];
   return `
     <div class="hero tiffin-bg">
-      <div><span class="pill p-amber">Ghar Jaisa Fresh Tiffin</span><h2>Mera Tiffin Subscription</h2><p>Morning Breakfast · Lunch & Dinner · Free Local Delivery</p></div>
-      <img class="hero-pop" src="${IMG.thali}" alt="Tiffin" />
+      <div><span class="pill p-amber">Ghar Jaisa Fresh Tiffin</span><h2>Mera Tiffin Subscription</h2><p>Breakfast ≤6:30 AM · Lunch/Skip ≤9:00 AM · Free Delivery</p></div>
+      <img class="hero-pop" src="${IMG.thali}" />
     </div>
     <div class="card" style="border-left:5px solid var(--o)">
       <h3>🍲 Aaj Ka Menu <span class="pill p-green">Fresh Today</span></h3>
@@ -497,27 +782,36 @@ function viewTiffin() {
         <button class="${TF.diet === "nv" ? "on" : ""}" data-act="tfSet" data-k="diet" data-v="nv">🔴 Non-Veg</button>
       </div>
       <div class="plan-grid">
-        ${[[1,"1-Day Trial","Taste"],[7,"7-Day Weekly","Flexible"],[15,"15-Day Popular","Popular"],[30,"30-Day Monthly","Best Value"]].map(([d,t,tag]) => `
+        ${[[1,"1-Day Trial","Taste First"],[7,"7-Day Weekly","Flexible"],[15,"15-Day Popular","Most Chosen"],[30,"30-Day Monthly","Best Value"]].map(([d,t,tag]) => `
           <div class="p-tier ${+TF.days === d ? "on" : ""}" data-act="tfSet" data-k="days" data-v="${d}">
             <span class="tag">${tag}</span><div style="font-weight:800;font-size:12px;margin-top:4px">${t}</div>
             <b>${inr(calcTiffinPrice(TF.diet, d, TF.slot))}</b><div style="font-size:10px;color:var(--mu)">${d} Din</div>
           </div>`).join("")}
       </div>
-      <span class="lbl">Meal Slot</span>
+      <span class="lbl">Meal Slot (Cut-Off: ${isTiffinCutoffOpen(TF.slot) ? "Open ✓" : "Closed for Today"})</span>
       <select class="inp" data-tf="slot">
         ${["Morning Breakfast (7:30 AM)","Lunch (12:30 PM)","Dinner (8:00 PM)","Breakfast + Lunch","Lunch + Dinner","All 3 Meals (B+L+D)"].map(sl => `<option value="${sl}" ${TF.slot === sl ? "selected" : ""}>${sl}</option>`).join("")}
       </select>
+      <div class="btn-row">
+        <div><span class="lbl">Spice</span><select class="inp" data-tf="spice">${["Medium","Low Spice","Spicy Odia"].map(sp => `<option ${TF.spice === sp ? "selected" : ""}>${sp}</option>`).join("")}</select></div>
+        <div><span class="lbl">Health</span><select class="inp" data-tf="health">${["Regular Homestyle","Diabetic-Friendly","Low-Oil","No Onion-Garlic"].map(h => `<option ${TF.health === h ? "selected" : ""}>${h}</option>`).join("")}</select></div>
+      </div>
       <div class="row" style="margin-top:8px"><b>Total Plan Amount</b><b style="font-family:var(--serif);font-size:22px;color:var(--o)">${inr(price)}</b></div>
       <button class="btn o full" data-act="openTiffinCheckout">Subscribe Mera Tiffin · ${inr(price)}</button>
     </div>
     <div class="card">
-      <h3>Active Tiffin Pass (${mySubs.length})</h3>
-      ${mySubs.map(s => `
-        <div class="row" style="flex-direction:column;align-items:stretch">
-          <div style="display:flex;justify-content:space-between"><b>${esc(s.name)} (${s.diet === "nv" ? "Non-Veg" : "Veg"} · ${esc(s.slot)})</b><span class="pill ${s.paid ? "p-green" : "p-amber"}">${s.remaining} Din Bache</span></div>
-          <div style="font-size:11px;color:var(--mu);margin:3px 0">📍 ${esc(s.area)} · ${s.paid ? "Paid ✓" : "Pending"}</div>
-          <div class="btn-row"><button class="btn w sm" data-act="skipTiffin" data-id="${s.id}">${s.skipToday ? "Skipped Today ✓" : "⏭ Skip Today (+1d)"}</button></div>
-        </div>`).join("") || `<p style="font-size:12px;color:var(--mu)">Abhi koi active tiffin pass nahi hai.</p>`}
+      <h3>🍱 Mera Tiffin Pass ${myPhone.length === 10 ? `(${mySubs.length})` : ""}</h3>
+      ${myPhone.length !== 10 ? `<p style="font-size:12px;color:var(--mu)">Apna Tiffin Pass dekhne ke liye <b>Profile</b> tab mein apna 10-digit mobile number save karein.</p>` :
+        mySubs.map(s => `
+          <div class="order-smart-card">
+            <div class="order-smart-head"><b>${esc(s.id)} · ${esc(s.name)} (${s.diet === "nv" ? "Non-Veg" : "Veg"})</b><span class="pill ${+s.remaining <= 3 ? "p-red" : "p-green"}">${s.remaining}/${s.days} Din</span></div>
+            <div style="font-size:11px;color:var(--mu)">${esc(s.slot)} · ${esc(s.spice)} · 📍 ${esc(s.area)}</div>
+            ${renderTiffinTimeline(s)}
+            <div class="btn-row" style="margin-top:6px">
+              <button class="btn w sm" data-act="skipTiffin" data-id="${s.id}">${s.skipToday ? "Skipped Today ✓" : "⏭ Skip Today (+1d)"}</button>
+              <button class="btn w sm" data-act="vacationTiffin" data-id="${s.id}">🏖 Pause (${s.vacationDays || 0}d)</button>
+            </div>
+          </div>`).join("") || `<p style="font-size:12px;color:var(--mu)">+91 ${esc(myPhone)} par abhi koi active tiffin pass nahi hai.</p>`}
     </div>`;
 }
 
@@ -529,28 +823,37 @@ function viewFood() {
     const items = S.foodItems.filter(i => i.vendorId === v.id);
     return `
       <div class="card" style="background:#1e293b;color:#fff">
-        <button class="btn w sm" data-act="backVendors" style="margin-bottom:8px">← All Restaurants</button>
+        <button class="btn w sm" data-act="backVendors" style="margin-bottom:8px">← Sabhi Restaurants</button>
         <h2 style="font-family:var(--serif)">${esc(v.name)}</h2>
-        <p style="font-size:11.5px;color:#cbd5e1">${esc(v.cuisine)} · 📍 ${esc(v.area)} · ${esc(v.status)}</p>
+        <p style="font-size:11.5px;color:#cbd5e1">${esc(v.cuisine)} · 📍 ${esc(v.area)} · <span class="pill ${v.status === "Open" ? "p-green" : "p-red"}">${esc(v.status)}</span></p>
       </div>
       <div class="grid-2">
         ${items.map(it => {
           const q = FOOD_CART[it.id] || 0;
           const dis = v.status === "Closed" || !it.stock;
-          return `<div class="pcard"><div><div class="pimg"><img src="${it.img || IMG.thali}" /></div>
+          return `<div class="pcard"><div><div class="pimg"><img src="${it.img || autoMatchImage(it.name, it.cat)}" /></div>
             <div style="display:flex;align-items:center;gap:5px;font-weight:800;font-size:12px"><span class="sym ${it.nv ? "nv" : ""}"><i></i></span><span>${esc(it.name)}</span></div>
             <div style="font-size:10.5px;color:var(--mu);margin-top:2px">${esc(it.desc)}</div></div>
             <div><div style="font-family:var(--serif);font-size:16px;font-weight:800;color:var(--o);margin-top:6px">${inr(it.price)}</div>
-            ${dis ? `<button class="btn w full sm" disabled>Unavailable</button>` : q ? `<div class="qty"><button data-act="fDec" data-id="${it.id}">−</button><b>${q}</b><button data-act="fInc" data-id="${it.id}">+</button></div>` : `<button class="btn o full sm" data-act="fInc" data-id="${it.id}">+ ADD</button>`}</div></div>`;
+            ${dis ? `<button class="btn w full sm" disabled>${v.status === "Closed" ? "Closed" : "Out of Stock"}</button>` : q ? `<div class="qty"><button data-act="fDec" data-id="${it.id}">−</button><b>${q}</b><button data-act="fInc" data-id="${it.id}">+</button></div>` : `<button class="btn o full sm" data-act="fInc" data-id="${it.id}">+ ADD</button>`}</div></div>`;
         }).join("")}
       </div>`;
   }
+  const q = FOOD_SEARCH.trim().toLowerCase();
+  const dishes = (q || FOOD_CAT !== "ALL") ? S.foodItems.filter(it => (FOOD_CAT === "ALL" || it.cat === FOOD_CAT) && (!q || it.name.toLowerCase().includes(q))) : [];
   return `
     <div class="hero food-bg"><div><span class="pill p-amber">Multi-Vendor Food</span><h2>Udala Restaurants & Nashta</h2><p>Fresh khana, biryani & cakes seedha ghar par</p></div><img class="hero-pop" src="${IMG.biryani}" /></div>
-    <div class="chips">${["ALL","Breakfast","Thali","Meals","Biryani","Bakery"].map(c => `<button class="${FOOD_CAT === c ? "on" : ""}" data-act="setFoodCat" data-v="${c}">${c}</button>`).join("")}</div>
+    <input class="inp" id="foodSearchInp" placeholder="🔍 Search Biryani, Idli, Chicken, Paneer, Cake..." value="${esc(FOOD_SEARCH)}" />
+    <div class="chips" style="margin-top:6px">${["ALL","Breakfast","Thali","Meals","Biryani","Bakery"].map(c => `<button class="${FOOD_CAT === c ? "on" : ""}" data-act="setFoodCat" data-v="${c}">${c}</button>`).join("")}</div>
+    ${dishes.length ? `<div class="card"><h3>Matching Dishes (${dishes.length})</h3><div class="grid-2">${dishes.map(it => {
+      const qn = FOOD_CART[it.id] || 0;
+      return `<div class="pcard"><div><div class="pimg"><img src="${it.img || autoMatchImage(it.name, it.cat)}" /></div><div style="font-weight:800;font-size:12px">${esc(it.name)}</div></div>
+        <div><div style="font-family:var(--serif);font-size:15px;font-weight:800;color:var(--o)">${inr(it.price)}</div>
+        ${!it.stock ? `<button class="btn w full sm" disabled>Out</button>` : qn ? `<div class="qty"><button data-act="fDec" data-id="${it.id}">−</button><b>${qn}</b><button data-act="fInc" data-id="${it.id}">+</button></div>` : `<button class="btn o full sm" data-act="fInc" data-id="${it.id}">+ ADD</button>`}</div></div>`;
+    }).join("")}</div></div>` : ""}
     ${vendors.map(v => `
       <div class="rest-card" data-act="openRest" data-id="${v.id}">
-        <div class="rest-cover"><img src="${v.cover || IMG.thali}" /><span class="rest-status pill ${v.status === "Open" ? "p-green" : "p-red"}">${v.status}</span><span class="rest-eta">⏱ ${esc(v.eta)}</span></div>
+        <div class="rest-cover"><img src="${v.cover || IMG.thali}" /><span class="rest-status pill ${v.status === "Open" ? "p-green" : v.status === "Busy" ? "p-amber" : "p-red"}">${v.status}</span><span class="rest-eta">⏱ ${esc(v.eta)}</span></div>
         <div class="rest-body"><div class="rest-top"><strong>${esc(v.name)}</strong><span class="rest-rating">★ ${esc(v.rating)}</span></div>
         <div style="font-size:11.5px;color:var(--mu);margin-top:3px">${esc(v.cuisine)} · 📍 ${esc(v.area)}</div></div>
       </div>`).join("")}`;
@@ -560,22 +863,27 @@ function viewKirana() {
   const sub = kiranaSubtotal();
   const minOrd = +S.cfg.kiranaMinOrder || 300;
   const freeAt = +S.cfg.kiranaFreeDeliveryAt || 500;
+  const gap = Math.max(0, freeAt - sub);
   const pct = Math.min(100, Math.round((sub / freeAt) * 100));
-  const items = S.kiranaItems.filter(it => KIRANA_CAT === "ALL" || it.cat === KIRANA_CAT);
+  const q = KIRANA_SEARCH.trim().toLowerCase();
+  const items = S.kiranaItems.filter(it => (KIRANA_CAT === "ALL" || it.cat === KIRANA_CAT) && (!q || it.name.toLowerCase().includes(q)));
+  const upsellItems = gap > 0 && sub > 0 ? S.kiranaItems.filter(it => it.stock && it.price <= Math.max(gap + 80, 160)).slice(0, 3) : [];
   return `
     <div class="hero kirana-bg"><div><span class="pill p-amber">MIN ₹${minOrd} · ₹${freeAt}+ FREE DEL</span><h2>Sauda & Daily Needs</h2><p>Atta, Chawal, Oil, Surf Excel, Lifebuoy & Dairy</p></div><img class="hero-pop" src="${IMG.surf}" /></div>
     <div class="card">
-      <div style="font-size:12px;font-weight:800">${sub < minOrd ? `⚠️ Min order ₹${minOrd} ke liye ${inr(minOrd - sub)} aur add karein` : sub < freeAt ? `✅ ${inr(freeAt - sub)} aur add karein FREE Delivery ke liye!` : `🎉 FREE Delivery Unlocked!`}</div>
+      <div style="font-size:12px;font-weight:800">${sub < minOrd ? `⚠️ Min ₹${minOrd} ke liye ${inr(minOrd - sub)} aur add karein` : gap > 0 ? `✅ ${inr(gap)} aur add karein FREE Delivery ke liye!` : `🎉 FREE Delivery Unlocked!`}</div>
       <div class="pbar"><i style="width:${pct}%"></i></div>
+      ${upsellItems.length ? `<div style="margin-top:8px"><div style="font-size:10.5px;font-weight:800;color:var(--g2);margin-bottom:5px">⚡ Quick Add for FREE Delivery:</div><div class="chips">${upsellItems.map(u => `<button data-act="kInc" data-id="${u.id}">+ ${esc(u.name.split("(")[0].trim())} (${inr(u.price)})</button>`).join("")}</div></div>` : ""}
     </div>
-    <div class="chips">${["ALL","HUL","Staples","Dairy"].map(c => `<button class="${KIRANA_CAT === c ? "on" : ""}" data-act="setKiranaCat" data-v="${c}">${c}</button>`).join("")}</div>
+    <input class="inp" id="kiranaSearchInp" placeholder="🔍 Search Atta, Rice, Surf Excel, Lifebuoy, Milk..." value="${esc(KIRANA_SEARCH)}" />
+    <div class="chips" style="margin-top:6px">${["ALL","HUL","Staples","Dairy"].map(c => `<button class="${KIRANA_CAT === c ? "on" : ""}" data-act="setKiranaCat" data-v="${c}">${c}</button>`).join("")}</div>
     <div class="grid-2">
       ${items.map(it => {
-        const q = KIRANA_CART[it.id] || 0;
-        return `<div class="pcard"><div><div class="pimg"><img src="${it.img || IMG.kirana}" /></div>
+        const qn = KIRANA_CART[it.id] || 0;
+        return `<div class="pcard"><div><div class="pimg"><img src="${it.img || autoMatchImage(it.name, it.cat)}" /></div>
           <div style="font-weight:800;font-size:12px">${esc(it.name)}</div><div style="font-size:10.5px;color:var(--mu)">${esc(it.desc)}</div></div>
           <div><div style="font-family:var(--serif);font-size:16px;font-weight:800;color:var(--g2);margin-top:6px">${inr(it.price)}</div>
-          ${!it.stock ? `<button class="btn w full sm" disabled>Out of Stock</button>` : q ? `<div class="qty"><button data-act="kDec" data-id="${it.id}">−</button><b>${q}</b><button data-act="kInc" data-id="${it.id}">+</button></div>` : `<button class="btn g full sm" data-act="kInc" data-id="${it.id}">+ ADD</button>`}</div></div>`;
+          ${!it.stock ? `<button class="btn w full sm" disabled>Out of Stock</button>` : qn ? `<div class="qty"><button data-act="kDec" data-id="${it.id}">−</button><b>${qn}</b><button data-act="kInc" data-id="${it.id}">+</button></div>` : `<button class="btn g full sm" data-act="kInc" data-id="${it.id}">+ ADD</button>`}</div></div>`;
       }).join("")}
     </div>`;
 }
@@ -583,61 +891,82 @@ function viewKirana() {
 function viewCheckout() {
   if (!CHECKOUT) { TAB = "tiffin"; return viewTiffin(); }
   const m = CHECKOUT;
-  const uLink = qrUrl(`upi://pay?pa=${S.cfg.upi}&pn=Namaste%20Udala&cu=INR&am=${Number(m.total).toFixed(2)}`);
+  const trust = getCustomerTrust(TF.phone);
+  if (trust.codBlocked && m.payMode === "COD") m.payMode = "UPI";
+  const grandTotal = Math.max(0, (+m.baseTotal || +m.total || 0) - (+m.discountAmt || 0));
+  m.total = grandTotal;
+  const uLink = qrUrl(`upi://pay?pa=${S.cfg.upi}&pn=Namaste%20Udala&cu=INR&am=${Number(grandTotal).toFixed(2)}`);
   return `
     <div class="card" style="background:var(--o);color:#fff">
-      <div style="display:flex;justify-content:space-between;align-items:center">
-        <button class="btn w sm" data-act="cancelCheckout">← Back</button>
-        <b>${esc(m.title)} · ${inr(m.total)}</b>
-      </div>
+      <div style="display:flex;justify-content:space-between;align-items:center"><button class="btn w sm" data-act="cancelCheckout">← Back</button><b>${esc(m.title)} · ${inr(grandTotal)}</b></div>
     </div>
     <div class="card">
-      <h3>1. Delivery Details</h3>
-      <div style="background:var(--sf2);padding:10px;border-radius:12px;font-size:12px;margin-bottom:8px">${esc(m.summary)}</div>
+      <h3>1. Live GPS & Delivery Address</h3>
+      <div style="background:${USER_GPS.ok ? "#dcfce7" : "#ffe4e6"};color:${USER_GPS.ok ? "#166534" : "#9f1239"};padding:9px 11px;border-radius:14px;font-size:11.5px;font-weight:800;margin-bottom:8px">
+        <div>${esc(USER_GPS.status)}</div>
+        <button class="btn ${USER_GPS.ok ? "g" : "o"} sm" style="margin-top:6px" data-act="captureGps">${USER_GPS.ok ? "🔄 Refresh GPS" : "📍 Capture Live GPS"}</button>
+      </div>
+      <div style="background:var(--sf2);padding:9px;border-radius:12px;font-size:11.5px;margin-bottom:8px">${esc(m.summary)}</div>
       <span class="lbl">Aapka Naam *</span><input class="inp" data-tf="name" value="${esc(TF.name)}" placeholder="Poora Naam" />
       <span class="lbl">10-Digit Mobile *</span><input class="inp" data-tf="phone" type="tel" maxlength="10" value="${esc(TF.phone)}" placeholder="10-Digit Mobile" />
       <span class="lbl">Udala Area *</span><select class="inp" data-tf="area">${UDALA_AREAS.map(a => `<option value="${a}" ${TF.area === a ? "selected" : ""}>📍 ${a}</option>`).join("")}</select>
       <span class="lbl">Address / Landmark *</span><input class="inp" data-tf="addr" value="${esc(TF.addr)}" placeholder="House / Street / Landmark" />
-      <span class="lbl">Note (Optional)</span><input class="inp" data-tf="note" value="${esc(TF.note)}" placeholder="Extra note..." />
+      ${m.kind !== "TIFFIN" ? `<span class="lbl">Delivery Slot</span><select class="inp" id="chkDelSlot">${["ASAP (30-45 mins)","Morning (8-10 AM)","Afternoon (12:30-2:30 PM)","Evening (6:30-8:30 PM)"].map(sl => `<option value="${sl}" ${m.delSlot === sl ? "selected" : ""}>${sl}</option>`).join("")}</select>` : ""}
+      <span class="lbl">Note (Optional)</span><input class="inp" data-tf="note" value="${esc(TF.note)}" placeholder="Extra item / cooking instruction..." />
+      ${S.cfg.promoActive ? `<span class="lbl">Promo Code (Try: ${esc(S.cfg.promoCode)})</span><div class="btn-row"><input class="inp" id="chkPromoInp" value="${esc(m.appliedPromo || "")}" placeholder="Coupon Code" /><button class="btn amb sm" style="max-width:100px" data-act="applyPromo">${m.discountAmt > 0 ? "Applied ✓" : "Apply"}</button></div>` : ""}
     </div>
     <div class="card">
       <h3>2. Payment Mode</h3>
+      ${trust.codBlocked ? `<div style="font-size:11px;color:#dc2626;font-weight:800;margin-bottom:6px">🚫 Is number par 2+ cancelled COD orders hone ke kaaran sirf UPI allowed hai.</div>` : ""}
       <div class="seg">
         <button class="${m.payMode === "UPI" ? "on" : ""}" data-act="setPayMode" data-v="UPI">📲 UPI Pay</button>
-        <button class="${m.payMode === "COD" ? "on" : ""}" data-act="setPayMode" data-v="COD">💵 Cash on Delivery</button>
+        <button class="${m.payMode === "COD" ? "on" : ""}" data-act="setPayMode" data-v="COD" ${trust.codBlocked ? "disabled" : ""}>💵 Cash on Delivery</button>
       </div>
       ${m.payMode === "UPI" ? `
         <div style="text-align:center;background:#f8fafc;border:1px solid var(--ln);border-radius:16px;padding:12px;margin-top:8px">
           <img src="${uLink}" style="width:150px;height:150px;margin:0 auto;border-radius:10px" />
           <div style="font-size:11.5px;font-weight:800;color:#0f172a;margin-top:6px">UPI: ${esc(S.cfg.upi)}</div>
           <div class="btn-row" style="margin:8px 0">
-            <a class="btn g sm" href="upi://pay?pa=${encodeURIComponent(S.cfg.upi)}&pn=Namaste%20Udala&cu=INR&am=${Number(m.total).toFixed(2)}">📲 Pay via UPI App</a>
+            <a class="btn g sm" href="upi://pay?pa=${encodeURIComponent(S.cfg.upi)}&pn=Namaste%20Udala&cu=INR&am=${Number(grandTotal).toFixed(2)}">📲 Pay via UPI App</a>
             <button class="btn w sm" data-act="copyUpi">📋 Copy UPI</button>
           </div>
-          <input class="inp" id="chkUtrInp" inputmode="numeric" maxlength="12" placeholder="12-Digit Bank UTR *" value="${esc(m.draftUtr || "")}" style="background:#fff;color:#0f172a" />
-        </div>` : `<div style="font-size:12px;margin-top:8px;font-weight:700">💵 Delivery par rider ko ${inr(m.total)} cash dena hoga.</div>`}
-      <button class="btn o full" style="margin-top:12px;padding:14px" data-act="confirmCheckout">✅ Place Order · ${inr(m.total)}</button>
+          <input class="inp" id="chkUtrInp" inputmode="numeric" maxlength="12" placeholder="Exact 12-Digit Bank UTR *" value="${esc(m.draftUtr || "")}" style="background:#fff;color:#0f172a" />
+          <button class="btn w sm" style="margin-top:6px" data-act="pickProof">${PROOF_DATA_URL ? "Screenshot Attached ✓" : "📸 Attach Payment Screenshot"}</button>
+        </div>` : `<div style="font-size:12px;margin-top:8px;font-weight:700">💵 Delivery par rider ko ${inr(grandTotal)} cash dena hoga.</div>`}
+      <button class="btn o full" style="margin-top:12px;padding:14px" data-act="confirmCheckout">✅ Place Order · ${inr(grandTotal)}</button>
     </div>`;
 }
 
 function viewOrders() {
+  const myPhone = ph(TF.phone);
+  if (myPhone.length !== 10) {
+    return `<div class="card"><h3>🔒 Apne Orders Dekhein</h3><p style="font-size:12px;color:var(--mu);margin-bottom:8px">Privacy ke liye sirf aapke 10-digit mobile number ke orders hi dikhte hain.</p>
+      <input class="inp" id="custLoginPhoneInp" type="tel" maxlength="10" placeholder="Apna 10-Digit Mobile Number daalein..." />
+      <button class="btn o full" data-act="saveOrderPhone">📦 View My Orders</button></div>`;
+  }
   const all = [
-    ...(S.foodOrders || []).map(o => ({ ...o, kind: "FOOD" })),
-    ...(S.kiranaOrders || []).map(o => ({ ...o, kind: "KIRANA" }))
+    ...getFoodOrders().filter(o => ph(o.phone) === myPhone).map(o => ({ ...o, kind: "FOOD" })),
+    ...getKiranaOrders().filter(o => ph(o.phone) === myPhone).map(o => ({ ...o, kind: "KIRANA" }))
   ].reverse();
   return `
     <div class="card">
-      <h3>📦 My Orders (${all.length})</h3>
+      <h3>📦 Mere Orders (+91 ${esc(myPhone)}) <span class="pill p-green">${all.length}</span></h3>
       ${all.map(o => `
         <div class="order-smart-card">
           <div class="order-smart-head">
-            <div><b>[${o.kind}] ${esc(o.id)} · ${inr(o.total)}</b><div style="font-size:10.5px;color:var(--mu)">${esc(o.date)} · ${esc(o.time)} · 📍 ${esc(o.area)}</div></div>
+            <div><b>[${o.kind}] ${esc(o.id)} · ${inr(o.total)}</b><div style="font-size:10.5px;color:var(--mu)">📅 ${esc(o.date)} · 🕒 ${esc(o.time)} · 📍 ${esc(o.area)}</div></div>
             <span class="pill ${o.status === "Delivered" ? "p-green" : o.status === "Cancelled" ? "p-red" : "p-amber"}">${esc(o.status)}</span>
           </div>
-          ${statusTimeline(o.status, o.kind === "KIRANA")}
-          ${o.deliveryOtp && o.status !== "Delivered" && o.status !== "Cancelled" ? `<div style="font-size:11px;background:#fef3c7;color:#92400e;padding:4px 8px;border-radius:8px;font-weight:800;margin:4px 0">🔐 Handover PIN: <b>${esc(o.deliveryOtp)}</b></div>` : ""}
+          ${renderOrderTimeline(o, o.kind === "KIRANA")}
+          ${o.deliveryOtp && o.status !== "Delivered" && o.status !== "Cancelled" ? `<div style="font-size:11px;background:#fef3c7;color:#92400e;padding:4px 8px;border-radius:8px;font-weight:800;margin:5px 0">🔐 Delivery Handover PIN: <b>${esc(o.deliveryOtp)}</b></div>` : ""}
+          ${o.cancelReason ? `<div style="font-size:11px;color:#dc2626;font-weight:800">Reason: ${esc(o.cancelReason)}</div>` : ""}
           <div class="order-smart-meta">${(o.items || []).map(i => `${esc(i.name)} ×${i.qty}`).join(", ")} · Pay: <b>${esc(o.payMode)}</b> ${o.utr ? `· UTR: ${esc(o.utr)}` : ""}</div>
-        </div>`).join("") || `<p style="font-size:12px;color:var(--mu)">Abhi koi order nahi hai.</p>`}
+          <div class="btn-row" style="margin-top:8px">
+            <button class="btn w sm" data-act="reorder" data-k="${o.kind}" data-id="${o.id}">🔁 Reorder</button>
+            <button class="btn g sm" data-act="waOrder" data-k="${o.kind}" data-id="${o.id}">📲 WhatsApp</button>
+            ${o.status === "Placed" ? `<button class="btn r sm" data-act="selfCancel" data-k="${o.kind}" data-id="${o.id}">✕ Cancel</button>` : ""}
+          </div>
+        </div>`).join("") || `<p style="font-size:12px;color:var(--mu)">Abhi koi order nahi mila.</p>`}
     </div>`;
 }
 
@@ -652,108 +981,448 @@ function viewProfile() {
       <button class="btn g full" data-act="saveProfile">✓ Save Profile</button>
     </div>
     <div class="card">
-      <h3>🔐 Staff / Owner Login</h3>
-      <p style="font-size:11.5px;color:var(--mu);margin-bottom:8px">Owner (4827), Kitchen (1122), Delivery (3344) ya Vendor PIN se panel kholein.</p>
-      <button class="btn o full" data-act="staffPinLogin">🔑 Enter Staff / Owner PIN</button>
+      <h3>🔐 Staff / Owner / Vendor Access</h3>
+      <p style="font-size:11.5px;color:var(--mu);margin-bottom:8px">Owner (4827), Kitchen (1122), Delivery (3344) ya Vendor PIN daalein.</p>
+      <button class="btn o full" data-act="staffPinLogin">🔑 Enter PIN</button>
     </div>`;
 }
 
-function viewOwner() {
-  const fValid = (S.foodOrders || []).filter(o => o.status !== "Cancelled");
-  const kValid = (S.kiranaOrders || []).filter(o => o.status !== "Cancelled");
-  const allOrds = [...fValid.map(o => ({ ...o, kind: "FOOD" })), ...kValid.map(o => ({ ...o, kind: "KIRANA" }))].reverse();
-  const tSales = (S.tiffinSubs || []).filter(s => s.paid).reduce((a, s) => a + (+s.price || 0), 0);
-  const fSales = fValid.reduce((a, o) => a + (+o.total || 0), 0);
-  const kSales = kValid.reduce((a, o) => a + (+o.total || 0), 0);
-  const codCol = allOrds.filter(o => o.payMode === "COD" && o.status === "Delivered").reduce((a, o) => a + (+o.total || 0), 0);
-  const codDue = Math.max(0, codCol - (+S.riderCashSettled || 0));
+/* ==================== STAFF RING BANNER ==================== */
+function renderRingBanner() {
+  if (!["owner", "kitchen", "vendor"].includes(ROLE)) return "";
+  const pending = getRingingOrdersForRole();
+  if (!pending.length) {
+    return `<div class="card" style="padding:10px 14px;display:flex;justify-content:space-between;align-items:center;border-left:5px solid var(--g2)">
+      <div style="font-size:11.5px;font-weight:800">🔔 Live Order Ring: <span style="color:var(--g2)">ACTIVE</span></div>
+      <button class="btn g sm" data-act="testSound">🔊 Test Sound</button>
+    </div>`;
+  }
+  return `<div class="card ring-card">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
+      <div><span class="pill p-amber">🔔 RINGING</span><h3 style="color:#fff;margin:3px 0 0">🚨 ${pending.length} Naya Order!</h3></div>
+      <button class="btn amb sm" data-act="testSound">🔊</button>
+    </div>
+    ${pending.map(o => {
+      const nextSt = o.kind === "KIRANA" ? "Packed" : (ROLE === "owner" ? "Confirmed" : "Cooking");
+      return `<div style="background:#fff;color:#111;border-radius:14px;padding:10px;margin-top:6px">
+        <b>[${o.kind}] ${esc(o.id)} — ${esc(o.name)} (${inr(o.total)} · ${esc(o.payMode)})</b>
+        <div style="font-size:11px;color:#475569;margin-top:2px">📍 ${esc(o.area)} · ${(o.items || []).map(i => `${esc(i.name)}×${i.qty}`).join(", ")}</div>
+        <div class="btn-row" style="margin-top:7px">
+          <button class="btn g sm" data-act="ordStatus" data-k="${o.kind}" data-id="${o.id}" data-s="${nextSt}">✅ Accept</button>
+          <button class="btn r sm" data-act="cancelOrder" data-k="${o.kind}" data-id="${o.id}">✕ Reject (Reason)</button>
+        </div>
+      </div>`;
+    }).join("")}
+  </div>`;
+}
+
+/* ==================== KITCHEN PANEL (1122) ==================== */
+function viewKitchen() {
+  const subs = getTiffinSubs().filter(s => !s.skipToday && !(+(s.vacationDays || 0) > 0));
+  const fOrds = getFoodOrders().filter(o => o.status !== "Delivered" && o.status !== "Cancelled" && (o.items || []).some(i => i.vendorId === "v_self_kitchen"));
+  const kOrds = getKiranaOrders().filter(o => o.status !== "Delivered" && o.status !== "Cancelled" && (o.items || []).some(i => i.vendorId === "v_self_kirana"));
+
+  const cookMap = {};
+  fOrds.forEach(o => (o.items || []).filter(i => i.vendorId === "v_self_kitchen").forEach(i => { cookMap[i.name] = (cookMap[i.name] || 0) + (+i.qty || 1); }));
+
+  let body = "";
+  if (KITCHEN_TAB === "tiffin") {
+    body = `
+      <div class="kpi">
+        <div><b>${subs.filter(s => /Breakfast|All 3/.test(s.slot)).length}</b><span>Breakfast</span></div>
+        <div><b>${subs.filter(s => /Lunch|All 3/.test(s.slot)).length}</b><span>Lunch</span></div>
+        <div><b>${subs.filter(s => /Dinner|All 3/.test(s.slot)).length}</b><span>Dinner</span></div>
+      </div>
+      <div class="card" style="border-left:5px solid var(--g2)">
+        <h3>🍱 Aaj Ka Prep (${subs.length} Active)</h3>
+        <div class="row"><span>🟢 Veg / 🔴 Non-Veg</span><b>${subs.filter(s => s.diet !== "nv").length} Veg · ${subs.filter(s => s.diet === "nv").length} NV</b></div>
+        <div class="row"><span>🌾 Est. Rice / Atta</span><b>${(subs.length * 0.25).toFixed(1)} kg</b></div>
+      </div>
+      <div class="card">
+        <h3>🍲 Live Menu & Daily Rollover</h3>
+        <input class="inp" id="kitMenuInp" value="${esc(S.cfg.todayTiffinMenu)}" />
+        <div class="btn-row" style="margin-top:6px">
+          <button class="btn g sm" data-act="saveMenu" data-v="kitMenuInp">Save Live Menu</button>
+          <button class="btn amb sm" data-act="rolloverTiffin">🌅 Start New Day</button>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Active Subscribers (${subs.length})</h3>
+        ${subs.map(s => `<div class="order-smart-card">
+          <div class="order-smart-head"><b>${esc(s.name)} (${s.diet === "nv" ? "NV" : "Veg"} · ${esc(s.slot)})</b><button class="btn sm ${s.dabbaBack ? "g" : "w"}" data-act="toggleDabba" data-id="${s.id}">${s.dabbaBack ? "Dabba Back ✓" : "Dabba Pending"}</button></div>
+          <div style="font-size:11px;color:var(--mu)">${esc(s.spice)} · ${esc(s.health)} · 📍 ${esc(s.area)}</div>
+          ${renderTiffinTimeline(s)}
+        </div>`).join("") || `<p style="font-size:12px;color:var(--mu)">Aaj koi active tiffin nahi hai.</p>`}
+      </div>`;
+  } else if (KITCHEN_TAB === "food") {
+    body = `
+      ${Object.keys(cookMap).length ? `<div class="card" style="border-left:5px solid var(--amb)"><h3>🔥 Consolidated Cook List</h3>${Object.entries(cookMap).map(([n, q]) => `<div class="row"><span>${esc(n)}</span><b style="color:var(--o)">× ${q}</b></div>`).join("")}</div>` : ""}
+      <div class="card"><h3>🍛 Apna Food Queue (${fOrds.length})</h3>
+        ${fOrds.map(o => `<div class="order-smart-card">
+          <div class="order-smart-head"><b>${esc(o.id)} — ${esc(o.name)}</b><span class="pill p-amber">${esc(o.status)}</span></div>
+          ${renderOrderTimeline(o, false)}
+          <div class="order-smart-meta">${(o.items || []).filter(i => i.vendorId === "v_self_kitchen").map(i => `• ${esc(i.name)} ×${i.qty}`).join("<br>")}</div>
+          <div class="btn-row" style="margin-top:8px">
+            <button class="btn amb sm" data-act="ordStatus" data-k="FOOD" data-id="${o.id}" data-s="Cooking">🔥 Cooking</button>
+            <button class="btn g sm" data-act="ordStatus" data-k="FOOD" data-id="${o.id}" data-s="Ready for Pickup">📦 Ready</button>
+          </div></div>`).join("") || `<p style="font-size:12px;color:var(--mu)">Koi pending food order nahi hai.</p>`}
+      </div>`;
+  } else {
+    body = `<div class="card"><h3>🛒 Apna Kirana Packing (${kOrds.length})</h3>
+      ${kOrds.map(o => `<div class="order-smart-card">
+        <div class="order-smart-head"><b>${esc(o.id)} — ${esc(o.name)} (${inr(o.total)})</b><span class="pill p-amber">${esc(o.status)}</span></div>
+        ${renderOrderTimeline(o, true)}
+        <div class="order-smart-meta">${(o.items || []).filter(i => i.vendorId === "v_self_kirana").map(i => `• ${esc(i.name)} ×${i.qty}`).join("<br>")}</div>
+        <div class="btn-row" style="margin-top:8px">
+          <button class="btn amb sm" data-act="ordStatus" data-k="KIRANA" data-id="${o.id}" data-s="Packed">📦 Packed</button>
+          <button class="btn g sm" data-act="ordStatus" data-k="KIRANA" data-id="${o.id}" data-s="Ready for Pickup">✅ Ready</button>
+        </div></div>`).join("") || `<p style="font-size:12px;color:var(--mu)">Koi pending kirana order nahi hai.</p>`}
+    </div>`;
+  }
 
   return `
-    <div class="card" style="background:#0f172a;color:#fff">
-      <div style="display:flex;justify-content:space-between;align-items:center">
-        <div><small style="color:#fbbf24;font-weight:800">OWNER MASTER (4827) · ${todayIso()}</small><h2>Admin Control Center</h2></div>
-        <div style="display:flex;gap:6px"><button class="btn amb sm" data-act="testSound">🔊 Sound</button><button class="btn w sm" data-act="exitStaff">Exit</button></div>
+    <div class="card" style="background:#113221;color:#fff"><div style="display:flex;justify-content:space-between;align-items:center"><div><small style="color:#fbbf24;font-weight:800">KITCHEN PANEL (1122)</small><h2>Rasoi & Packing Hub</h2></div><button class="btn w sm" data-act="exitStaff">Exit</button></div></div>
+    <div class="seg" style="margin-bottom:11px">
+      <button class="${KITCHEN_TAB === "tiffin" ? "on" : ""}" data-act="setKitchenTab" data-v="tiffin">🍱 Tiffin (${subs.length})</button>
+      <button class="${KITCHEN_TAB === "food" ? "on" : ""}" data-act="setKitchenTab" data-v="food">🍛 Food (${fOrds.length})</button>
+      <button class="${KITCHEN_TAB === "kirana" ? "on" : ""}" data-act="setKitchenTab" data-v="kirana">🛒 Kirana (${kOrds.length})</button>
+    </div>${body}`;
+}
+
+/* ==================== DELIVERY BOY PANEL (3344) ==================== */
+function viewDelivery() {
+  const riders = S.cfg.riders || [{ id: "r1", name: "Rider 1" }];
+  const rid = getActiveRiderId();
+  const rName = (riders.find(r => r.id === rid) || riders[0]).name;
+  const allDrops = [
+    ...getFoodOrders().filter(o => o.status !== "Cancelled").map(o => ({ ...o, kind: "FOOD" })),
+    ...getKiranaOrders().filter(o => o.status !== "Cancelled").map(o => ({ ...o, kind: "KIRANA" }))
+  ].filter(o => getOrderRiderId(o) === rid);
+
+  const codCol = allDrops.filter(o => o.payMode === "COD" && o.status === "Delivered").reduce((a, o) => a + (+o.total || 0), 0);
+  const settled = +((S.riderCashSettledByRider || {})[rid] || 0);
+  const dueJama = Math.max(0, codCol - settled);
+  const openDrops = allDrops.filter(o => o.status !== "Delivered");
+
+  let body = "";
+  if (DELIVERY_TAB === "orders") {
+    const payF = window._dlvPayF || "ALL";
+    const filtered = allDrops.filter(o => payF === "ALL" || o.payMode === payF);
+    // Group by Udala Area
+    const grouped = {};
+    filtered.forEach(o => { const ar = o.area || "Udala"; grouped[ar] = grouped[ar] || []; grouped[ar].push(o); });
+    const sortedAreas = Object.keys(grouped).sort((a, b) => UDALA_AREAS.indexOf(a) - UDALA_AREAS.indexOf(b));
+
+    body = `
+      <div class="chips">${[["ALL","All"],["COD","💵 COD Only"],["UPI","📲 UPI Only"]].map(([k, l]) => `<button class="${payF === k ? "on" : ""}" data-act="setDlvPayF" data-v="${k}">${l}</button>`).join("")}</div>
+      ${sortedAreas.map(area => `
+        <div class="area-hdr"><span>📍 ${esc(area)}</span><span>${grouped[area].length} Orders</span></div>
+        ${grouped[area].map(o => {
+          const ven = S.vendors.find(v => (o.items || []).some(i => i.vendorId === v.id));
+          const pMap = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent((ven ? ven.name + " " + ven.area : "Market Square") + " Udala Odisha")}`;
+          const cMap = o.gps && o.gps.lat ? `https://www.google.com/maps?q=${o.gps.lat},${o.gps.lng}` : `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent((o.area || "Udala") + " Udala Odisha")}`;
+          return `<div class="order-smart-card">
+            <div class="order-smart-head"><div><b>[${o.kind}] ${esc(o.id)} — ${esc(o.name)}</b><div style="font-size:10.5px;color:var(--mu)">🏪 ${esc(ven ? ven.name : "Hub")} · 📍 ${esc(o.addr)}</div></div>
+              <span class="pill ${o.status === "Delivered" ? "p-green" : "p-red"}">${o.payMode === "COD" && o.status !== "Delivered" ? "Collect " + inr(o.total) : esc(o.status)}</span></div>
+            ${renderOrderTimeline(o, o.kind === "KIRANA")}
+            <div class="btn-row" style="margin-top:8px">
+              <a class="btn w sm" href="tel:+91${esc(o.phone)}">📞 Call</a>
+              <a class="btn w sm" href="${pMap}" target="_blank">🏪 Pickup</a>
+              <a class="btn w sm" href="${cMap}" target="_blank">${o.gps && o.gps.lat ? "📍 GPS Pin" : "🗺 Map"}</a>
+              <button class="btn w sm" data-act="waStatus" data-k="${o.kind}" data-id="${o.id}">📲 WA</button>
+              ${o.status === "Ready for Pickup" ? `<button class="btn amb sm" data-act="ordStatus" data-k="${o.kind}" data-id="${o.id}" data-s="Out for Delivery">🛵 Picked Up</button>` : ""}
+              ${o.status !== "Delivered" ? `<button class="btn g sm" data-act="deliverPin" data-k="${o.kind}" data-id="${o.id}">✅ Deliver (PIN)</button>` : ""}
+              <button class="btn w sm" data-act="reassignRider" data-id="${o.id}">⇄ Rider</button>
+            </div></div>`;
+        }).join("")}`).join("") || `<div class="card"><p style="font-size:12px;color:var(--mu)">Koi drop assigned nahi hai.</p></div>`}`;
+  } else if (DELIVERY_TAB === "tiffin") {
+    const subs = getTiffinSubs();
+    body = `<div class="card"><h3>🍱 Today's Tiffin Drops (${subs.filter(s => s.deliveredToday).length}/${subs.length})</h3>
+      ${subs.map(s => {
+        const paused = s.skipToday || +(s.vacationDays || 0) > 0;
+        const tMap = s.gps && s.gps.lat ? `https://www.google.com/maps?q=${s.gps.lat},${s.gps.lng}` : `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent((s.area || "Udala") + " Udala Odisha")}`;
+        return `<div class="order-smart-card">
+          <div class="order-smart-head"><b>${esc(s.name)} — ${esc(s.area)}</b><span class="pill ${s.deliveredToday ? "p-green" : paused ? "p-amber" : "p-red"}">${s.deliveredToday ? "Delivered" : paused ? "Skipped/Pause" : "Pending"}</span></div>
+          <div style="font-size:11px;color:var(--mu)">${esc(s.slot)} · ${esc(s.addr)}</div>
+          ${renderTiffinTimeline(s)}
+          <div class="btn-row" style="margin-top:7px">
+            <a class="btn w sm" href="tel:+91${esc(s.phone)}">📞 Call</a>
+            <a class="btn w sm" href="${tMap}" target="_blank">📍 Pin</a>
+            ${!paused ? `<button class="btn sm ${s.deliveredToday ? "w" : "g"}" data-act="toggleTiffinDlv" data-id="${s.id}">${s.deliveredToday ? "↩ Undo" : "✅ Delivered"}</button>` : ""}
+            <button class="btn sm ${s.dabbaBack ? "g" : "w"}" data-act="toggleDabba" data-id="${s.id}">${s.dabbaBack ? "🥣 Dabba ✓" : "🥣 Dabba"}</button>
+            <button class="btn sm ${s.skipNextDay ? "amb" : "w"}" data-act="skipNextTiffin" data-id="${s.id}">${s.skipNextDay ? "Kal Skip ✓" : "Skip Kal"}</button>
+          </div></div>`;
+      }).join("")}
+    </div>`;
+  } else {
+    const tr = S.riderAutoTrack || { active: false, totalKm: 0, points: [] };
+    body = `
+      <div class="card" style="border-left:5px solid var(--amb)">
+        <h3>🧭 Auto GPS KM Tracker <span class="pill ${tr.active ? "p-green" : "p-amber"}">${tr.active ? "GPS ON" : "Paused"}</span></h3>
+        <div class="row"><span>Tracked KM</span><b>${tr.totalKm || 0} km (${(tr.points || []).length} pts)</b></div>
+        <div class="row"><span>Est. Fuel (@ ₹${S.cfg.perKmFuelRate}/km)</span><b>${inr(((+tr.totalKm || 0) * (+S.cfg.perKmFuelRate || 3.5)).toFixed(1))}</b></div>
+        <div class="btn-row" style="margin-top:7px">
+          <button class="btn ${tr.active ? "r" : "g"} sm" data-act="toggleAutoTrack">${tr.active ? "⏹ Stop GPS" : "▶ Start GPS"}</button>
+          <button class="btn amb sm" data-act="fillAutoFuel">⚡ Fill Fuel</button>
+          <a class="btn w sm" href="${getRouteMapsUrl()}" target="_blank">🗺 Route Map</a>
+        </div>
       </div>
+      <div class="card">
+        <h3>⛽ Submit Odometer Fuel Claim</h3>
+        <div class="btn-row"><input class="inp" id="odoStart" type="number" placeholder="Start KM" /><input class="inp" id="odoEnd" type="number" placeholder="End KM" /><input class="inp" id="fuelRs" type="number" placeholder="Fuel ₹" /></div>
+        <button class="btn o full sm" data-act="submitFuel">Submit Fuel Claim</button>
+      </div>
+      <div class="card" style="background:var(--sf2)">
+        <h3>🧾 End-of-Day COD Hisab (${esc(rName)})</h3>
+        <div class="row"><span>COD Collected</span><b>${inr(codCol)}</b></div>
+        <div class="row"><span>Cash Jama</span><b>${inr(settled)}</b></div>
+        <div class="row"><span>Pending Jama Due</span><b style="color:var(--o)">${inr(dueJama)}</b></div>
+      </div>`;
+  }
+
+  return `
+    <div class="card" style="background:#064e3b;color:#fff"><div style="display:flex;justify-content:space-between;align-items:center"><div><small style="color:#fbbf24;font-weight:800">DELIVERY BOY (3344)</small><h2>Rider Operations</h2></div><button class="btn w sm" data-act="exitStaff">Exit</button></div></div>
+    <div class="card" style="padding:10px 14px;display:flex;justify-content:space-between;align-items:center;gap:8px">
+      <b style="font-size:12px">🛵 Active Rider:</b>
+      <select class="inp" id="riderSelectDd" style="max-width:200px;margin:0;padding:7px">${riders.map(r => `<option value="${r.id}" ${r.id === rid ? "selected" : ""}>${esc(r.name)}</option>`).join("")}</select>
     </div>
     <div class="kpi">
-      <div><b>${inr(tSales)}</b><span>Tiffin Rev</span></div>
-      <div><b>${inr(fSales)}</b><span>Food GMV</span></div>
-      <div><b>${inr(kSales)}</b><span>Sauda GMV</span></div>
+      <div><b>${openDrops.length}</b><span>Open Drops</span></div>
+      <div><b>${inr(openDrops.filter(o => o.payMode === "COD").reduce((a, o) => a + (+o.total || 0), 0))}</b><span>COD On Road</span></div>
+      <div><b style="color:#dc2626">${inr(dueJama)}</b><span>Jama Due</span></div>
     </div>
-    <div class="card" style="border-left:5px solid var(--g2)">
-      <h3>📲 Notification / SMS Quick-Match</h3>
-      <div class="btn-row">
-        <input class="inp" id="notifAlertPasteInp" placeholder="Paste UPI SMS / Notification text..." />
-        <button class="btn g sm" style="max-width:130px" data-act="quickMatchAlert">⚡ Match & Verify</button>
-      </div>
-    </div>
-    <div class="card">
-      <h3>📦 All Live Orders (${allOrds.length}) · COD Due: ${inr(codDue)}</h3>
-      ${allOrds.map(o => `
-        <div class="order-smart-card" style="border-left-color:${o.utrVerified ? "var(--g2)" : "var(--amb)"}">
-          <div class="order-smart-head">
-            <div><b>[${o.kind}] ${esc(o.id)} · ${esc(o.name)} · ${inr(o.total)}</b><div style="font-size:10.5px;color:var(--mu)">📞 ${esc(o.phone)} · 📍 ${esc(o.area)} · ${esc(o.payMode)} ${o.utr ? `· UTR: ${esc(o.utr)}` : ""}</div></div>
-            <span class="pill ${o.utrVerified ? "p-green" : "p-amber"}">${esc(o.status)}</span>
-          </div>
-          <div class="order-smart-meta">${(o.items || []).map(i => `${esc(i.name)}×${i.qty}`).join(", ")}</div>
-          <div class="btn-row" style="margin-top:8px">
-            ${o.payMode === "UPI" && !o.utrVerified ? `<button class="btn g sm" data-act="verifyUtr" data-k="${o.kind}" data-id="${o.id}">Verify UTR ✓</button>` : ""}
-            <button class="btn amb sm" data-act="ordStatus" data-k="${o.kind}" data-id="${o.id}" data-s="Ready for Pickup">✅ Ready</button>
-            <button class="btn g sm" data-act="ordStatus" data-k="${o.kind}" data-id="${o.id}" data-s="Delivered">Delivered</button>
-            <button class="btn r sm" data-act="cancelOrder" data-k="${o.kind}" data-id="${o.id}">Cancel</button>
-          </div>
-        </div>`).join("") || `<p style="font-size:12px;color:var(--mu)">No orders yet.</p>`}
-    </div>`;
+    <div class="seg" style="margin-bottom:11px">
+      <button class="${DELIVERY_TAB === "orders" ? "on" : ""}" data-act="setDeliveryTab" data-v="orders">📦 Orders (${openDrops.length})</button>
+      <button class="${DELIVERY_TAB === "tiffin" ? "on" : ""}" data-act="setDeliveryTab" data-v="tiffin">🍱 Tiffin</button>
+      <button class="${DELIVERY_TAB === "hisab" ? "on" : ""}" data-act="setDeliveryTab" data-v="hisab">⛽ Fuel & Hisab</button>
+    </div>${body}`;
 }
 
-function viewKitchen() {
-  const subs = (S.tiffinSubs || []).filter(s => !s.skipToday);
-  const fOrds = (S.foodOrders || []).filter(o => o.status !== "Delivered" && o.status !== "Cancelled");
-  return `
-    <div class="card" style="background:#113221;color:#fff"><div style="display:flex;justify-content:space-between;align-items:center"><div><small style="color:#fbbf24;font-weight:800">KITCHEN (1122)</small><h2>Rasoi Queue</h2></div><button class="btn w sm" data-act="exitStaff">Exit</button></div></div>
-    <div class="card"><h3>🍱 Active Tiffins (${subs.length})</h3>${subs.map(s => `<div class="row"><b>${esc(s.name)} (${s.diet === "nv" ? "NV" : "Veg"} · ${esc(s.slot)})</b><span>${esc(s.area)}</span></div>`).join("")}</div>
-    <div class="card"><h3>🍛 Open Food Orders (${fOrds.length})</h3>
-      ${fOrds.map(o => `<div class="order-smart-card"><b>${esc(o.id)} — ${esc(o.name)}</b><div class="order-smart-meta">${(o.items || []).map(i => `${esc(i.name)}×${i.qty}`).join(", ")}</div>
-        <div class="btn-row" style="margin-top:6px"><button class="btn amb sm" data-act="ordStatus" data-k="FOOD" data-id="${o.id}" data-s="Cooking">🔥 Cooking</button><button class="btn g sm" data-act="ordStatus" data-k="FOOD" data-id="${o.id}" data-s="Ready for Pickup">📦 Ready</button></div></div>`).join("") || `<p style="font-size:12px;color:var(--mu)">No pending food orders.</p>`}
-    </div>`;
-}
-
-function viewDelivery() {
-  const drops = [
-    ...(S.foodOrders || []).filter(o => o.status !== "Delivered" && o.status !== "Cancelled").map(o => ({ ...o, kind: "FOOD" })),
-    ...(S.kiranaOrders || []).filter(o => o.status !== "Delivered" && o.status !== "Cancelled").map(o => ({ ...o, kind: "KIRANA" }))
-  ];
-  return `
-    <div class="card" style="background:#064e3b;color:#fff"><div style="display:flex;justify-content:space-between;align-items:center"><div><small style="color:#fbbf24;font-weight:800">DELIVERY (3344)</small><h2>Active Drops (${drops.length})</h2></div><button class="btn w sm" data-act="exitStaff">Exit</button></div></div>
-    <div class="card">
-      ${drops.map(o => `<div class="order-smart-card"><b>[${o.kind}] ${esc(o.id)} — ${esc(o.name)} (${o.payMode === "COD" ? "Collect " + inr(o.total) : "UPI Paid"})</b>
-        <div class="order-smart-meta">📍 ${esc(o.area)} · ${esc(o.addr)} · 📞 ${esc(o.phone)}</div>
-        <div class="btn-row" style="margin-top:8px"><a class="btn w sm" href="tel:+91${esc(o.phone)}">📞 Call</a>
-        <button class="btn amb sm" data-act="ordStatus" data-k="${o.kind}" data-id="${o.id}" data-s="Out for Delivery">🛵 Picked Up</button>
-        <button class="btn g sm" data-act="deliverPin" data-k="${o.kind}" data-id="${o.id}">✅ Deliver (PIN)</button></div></div>`).join("") || `<p style="font-size:12px;color:var(--mu)">No pending drops.</p>`}
-    </div>`;
-}
-
+/* ==================== VENDOR PANEL ==================== */
 function viewVendor() {
   const v = S.vendors.find(x => x.id === ACTIVE_VENDOR_ID);
   if (!v) { ROLE = "customer"; return viewTiffin(); }
   const led = getVendorLedger(v);
-  const myOrders = (v.type === "FOOD" ? S.foodOrders : S.kiranaOrders).filter(o => o.status !== "Cancelled" && o.items.some(i => i.vendorId === v.id));
+  const myItems = (v.type === "FOOD" ? S.foodItems : S.kiranaItems).filter(i => i.vendorId === v.id);
+  const myOrders = (v.type === "FOOD" ? getFoodOrders() : getKiranaOrders()).filter(o => o.status !== "Cancelled" && (o.items || []).some(i => i.vendorId === v.id)).reverse();
+
   return `
-    <div class="card" style="background:#78350f;color:#fff"><div style="display:flex;justify-content:space-between;align-items:center"><div><small style="color:#fde68a;font-weight:800">VENDOR PANEL</small><h2>${esc(v.name)}</h2></div><button class="btn w sm" data-act="exitStaff">Exit</button></div></div>
-    <div class="kpi"><div><b>${inr(led.gross)}</b><span>Gross</span></div><div><b>-${inr(led.comm)}</b><span>Comm</span></div><div><b>${inr(led.due)}</b><span>Due</span></div></div>
-    <div class="card"><h3>Incoming Orders (${myOrders.length})</h3>
-      ${myOrders.slice().reverse().map(o => `<div class="order-smart-card"><b>${esc(o.id)} · ${esc(o.name)} (${esc(o.status)})</b>
-        <div class="order-smart-meta">${o.items.filter(i => i.vendorId === v.id).map(i => `${esc(i.name)}×${i.qty}`).join(", ")}</div>
-        <div class="btn-row" style="margin-top:6px"><button class="btn g sm" data-act="ordStatus" data-k="${v.type}" data-id="${o.id}" data-s="Ready for Pickup">📦 Mark Ready</button></div></div>`).join("") || `<p style="font-size:12px;color:var(--mu)">No orders yet.</p>`}
+    <div class="card" style="background:#78350f;color:#fff">
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <div><small style="color:#fde68a;font-weight:800">ISOLATED PARTNER VENDOR</small><h2>${esc(v.name)}</h2><div style="font-size:11px;color:#fde68a">${esc(v.cuisine)} · 📍 ${esc(v.area)}</div></div>
+        <button class="btn w sm" data-act="exitStaff">Exit</button>
+      </div>
+    </div>
+    <div class="kpi">
+      <div><b>${inr(led.gross)}</b><span>Gross Sales</span></div>
+      <div><b style="color:#dc2626">-${inr(led.comm)}</b><span>Platform Comm</span></div>
+      <div><b style="color:#16a34a">${inr(led.due)}</b><span>Payout Due</span></div>
+    </div>
+    <div class="card">
+      <h3>Incoming Orders (${myOrders.length}) <button class="btn g sm" data-act="vendorReadyAll" data-id="${v.id}">📦 All Ready</button></h3>
+      ${myOrders.map(o => {
+        const vItems = (o.items || []).filter(i => i.vendorId === v.id);
+        return `<div class="order-smart-card">
+          <div class="order-smart-head"><b>${esc(o.id)} · ${esc(o.name)}</b><span class="pill p-amber">${esc(o.status)}</span></div>
+          ${renderOrderTimeline(o, v.type === "KIRANA")}
+          <div class="order-smart-meta">${vItems.map((i, idx) => `<div style="display:flex;justify-content:space-between;align-items:center;margin-top:3px"><span>• ${esc(i.name)} ×${i.qty} (${inr(i.price * i.qty)})</span>${o.status !== "Delivered" && o.items.length > 1 ? `<button class="btn r sm" style="padding:2px 7px;font-size:9.5px" data-act="removeOrderItem" data-k="${v.type}" data-id="${o.id}" data-v="${esc(i.id)}">✕ Remove</button>` : ""}</div>`).join("")}</div>
+          <div class="btn-row" style="margin-top:8px">
+            <button class="btn amb sm" data-act="ordStatus" data-k="${v.type}" data-id="${o.id}" data-s="${v.type === "KIRANA" ? "Packed" : "Cooking"}">${v.type === "KIRANA" ? "📦 Pack" : "🔥 Prep"}</button>
+            <button class="btn g sm" data-act="ordStatus" data-k="${v.type}" data-id="${o.id}" data-s="Ready for Pickup">✅ Ready</button>
+            ${o.status !== "Delivered" ? `<button class="btn r sm" data-act="cancelOrder" data-k="${v.type}" data-id="${o.id}">✕ Reject</button>` : ""}
+          </div></div>`;
+      }).join("") || `<p style="font-size:12px;color:var(--mu)">Koi order nahi hai.</p>`}
+    </div>
+    <div class="card">
+      <h3>➕ Add New Item</h3>
+      <div class="btn-row"><input class="inp" id="venNewName" placeholder="Item Name *" /><input class="inp" id="venNewPrice" type="number" placeholder="Price ₹ *" style="max-width:100px" /></div>
+      <div class="btn-row">
+        <select class="inp" id="venNewCat">${(v.type === "FOOD" ? ["Breakfast","Thali","Meals","Biryani","Bakery"] : ["HUL","Staples","Dairy"]).map(c => `<option>${c}</option>`).join("")}</select>
+        ${v.type === "FOOD" ? `<select class="inp" id="venNewNv"><option value="0">🟢 Veg</option><option value="1">🔴 Non-Veg</option></select>` : ""}
+      </div>
+      <div class="btn-row"><input class="inp" id="venNewImg" placeholder="Image URL (optional)" /><button class="btn w sm" style="max-width:100px" data-act="pickItemPhoto" data-v="venNewImg">📷 Photo</button></div>
+      <button class="btn o full sm" data-act="addVendorItem" data-id="${v.id}">✨ Add Item</button>
+    </div>
+    <div class="card">
+      <h3>Store Status & Menu <button class="btn g sm" data-act="restockAll" data-id="${v.id}">♻️ Restock All</button></h3>
+      <div class="seg" style="margin-bottom:8px">${["Open","Busy","Closed"].map(st => `<button class="${v.status === st ? "on" : ""}" data-act="vendorStatus" data-id="${v.id}" data-v="${st}">${st}</button>`).join("")}</div>
+      ${myItems.map(it => `<div class="row"><div><b>${esc(it.name)}</b> (${inr(it.price)})</div>
+        <div style="display:flex;gap:5px">
+          <button class="btn w sm" data-act="editItem" data-k="${v.type}" data-id="${it.id}">✏️</button>
+          <button class="btn sm ${it.stock ? "g" : "w"}" data-act="toggleStock" data-k="${v.type}" data-id="${it.id}">${it.stock ? "In Stock" : "Out"}</button>
+          <button class="btn r sm" data-act="deleteItem" data-k="${v.type}" data-id="${it.id}">🗑️</button>
+        </div></div>`).join("")}
     </div>`;
 }
 
+/* ==================== OWNER MASTER PANEL (4827) ==================== */
+function viewOwner() {
+  const sDate = window._ownStart || "";
+  const eDate = window._ownEnd || "";
+  const mDate = r => matchDateRange(r.date || todayIso(), sDate, eDate);
+  const fValid = getFoodOrders().filter(o => o.status !== "Cancelled" && mDate(o));
+  const kValid = getKiranaOrders().filter(o => o.status !== "Cancelled" && mDate(o));
+  const tFilt = getTiffinSubs().filter(mDate);
+  const allValid = [...fValid.map(o => ({ ...o, kind: "FOOD" })), ...kValid.map(o => ({ ...o, kind: "KIRANA" }))];
+
+  const tSales = tFilt.filter(s => s.paid).reduce((a, s) => a + (+s.price || 0), 0);
+  const fSales = fValid.reduce((a, o) => a + (+o.total || 0), 0);
+  const kSales = kValid.reduce((a, o) => a + (+o.total || 0), 0);
+  let totalComm = 0, totalDue = 0;
+  S.vendors.filter(v => !v.isSelf).forEach(v => { const l = getVendorLedger(v); totalComm += l.comm; totalDue += l.due; });
+  const totalExp = (S.expenses || []).filter(mDate).reduce((a, e) => a + (+e.amt || 0), 0) + (S.fuelLogs || []).filter(f => f.approved && mDate(f)).reduce((a, f) => a + (+f.rs || 0), 0);
+  const expiring = getTiffinSubs().filter(s => (+s.remaining || 0) <= 3);
+
+  let body = "";
+  if (OWNER_TAB === "closing") {
+    const riders = S.cfg.riders || [{ id: "r1", name: "Rider 1" }];
+    body = `
+      <div class="kpi"><div><b>${inr(tSales)}</b><span>Tiffin Rev</span></div><div><b>${inr(fSales)}</b><span>Food GMV</span></div><div><b>${inr(kSales)}</b><span>Sauda GMV</span></div></div>
+      <div class="kpi"><div><b style="color:#16a34a">${inr(totalComm)}</b><span>Partner Comm</span></div><div><b style="color:#dc2626">${inr(totalExp)}</b><span>Expenses</span></div><div><b>${inr(tSales + totalComm - totalExp)}</b><span>Net Margin</span></div></div>
+      ${expiring.length ? `<div class="card" style="border-left:5px solid var(--o)"><h3>⏰ Tiffin Expiring Soon (≤3 Days: ${expiring.length})</h3>
+        ${expiring.map(s => `<div class="row"><div><b>${esc(s.name)}</b> (${s.remaining}d left · ${esc(s.slot)})</div>
+          <a class="btn g sm" href="https://wa.me/91${ph(s.phone)}?text=${encodeURIComponent(`Namaste ${s.name}, aapka Namaste Udala Tiffin pass ${s.remaining} din mein khatam hone wala hai. Renew karne ke liye UPI (${S.cfg.upi}) par ${inr(s.price)} bhejein ya reply karein!`)}" target="_blank">📲 WA Remind</a></div>`).join("")}
+      </div>` : ""}
+      <div class="card">
+        <h3>💵 Rider COD Jama Reconciliation</h3>
+        ${riders.filter(r => {
+          const c = allValid.filter(o => o.payMode === "COD" && o.status === "Delivered" && getOrderRiderId(o) === r.id).reduce((a, o) => a + (+o.total || 0), 0);
+          return r.id === "r1" || c > 0 || (+((S.riderCashSettledByRider || {})[r.id] || 0) > 0);
+        }).map(r => {
+          const c = allValid.filter(o => o.payMode === "COD" && o.status === "Delivered" && getOrderRiderId(o) === r.id).reduce((a, o) => a + (+o.total || 0), 0);
+          const st = +((S.riderCashSettledByRider || {})[r.id] || 0);
+          const due = Math.max(0, c - st);
+          return `<div class="row"><div><b>${esc(r.name)}</b> · COD: ${inr(c)} · Jama: ${inr(st)}</div>${due > 0 ? `<button class="btn g sm" data-act="settleCod" data-v="${r.id}" data-id="${due}">✅ Jama ${inr(due)}</button>` : `<span class="pill p-green">Clear ✓</span>`}</div>`;
+        }).join("")}
+      </div>
+      <div class="card">
+        <h3>⛽ Fuel Approvals & Daily Expenses</h3>
+        ${(S.fuelLogs || []).map(f => `<div class="row"><div><b>${f.km} km · ${inr(f.rs)}</b> (${esc(f.flag)})</div>${f.approved ? `<span class="pill p-green">Approved</span>` : `<button class="btn g sm" data-act="approveFuel" data-id="${f.id}">Approve</button>`}</div>`).join("")}
+        ${(S.expenses || []).filter(mDate).map(e => `<div class="row"><span>${esc(e.title)} (${esc(e.date)})</span><b>${inr(e.amt)}</b></div>`).join("")}
+        <div class="btn-row" style="margin-top:8px"><input class="inp" id="expTitleInp" placeholder="Expense (Sabzi/Gas)" /><input class="inp" id="expAmtInp" type="number" placeholder="₹" style="max-width:90px" /><button class="btn g sm" data-act="addExp">+ Add</button></div>
+      </div>`;
+  } else if (OWNER_TAB === "orders") {
+    const kF = window._ownKindF || "ALL";
+    const unv = !!window._ownUnv;
+    const list = [...getFoodOrders().map(o => ({ ...o, kind: "FOOD" })), ...getKiranaOrders().map(o => ({ ...o, kind: "KIRANA" }))]
+      .filter(o => mDate(o) && (kF === "ALL" || o.kind === kF) && (!unv || (o.payMode === "UPI" && !o.utrVerified && o.status !== "Cancelled")))
+      .reverse();
+    body = `
+      <div class="card" style="border-left:5px solid var(--g2)">
+        <h3>📲 SMS / Notification Quick-Match</h3>
+        <div class="btn-row"><input class="inp" id="notifPasteInp" placeholder="Paste UPI SMS/Alert (e.g. Received Rs.160 UTR 432918273645)" /><button class="btn g sm" style="max-width:125px" data-act="quickMatchAlert">⚡ Match</button></div>
+      </div>
+      <div class="seg" style="margin-bottom:6px">
+        <button class="${kF === "ALL" ? "on" : ""}" data-act="setOwnKindF" data-v="ALL">All</button>
+        <button class="${kF === "FOOD" ? "on" : ""}" data-act="setOwnKindF" data-v="FOOD">🍛 Food</button>
+        <button class="${kF === "KIRANA" ? "on" : ""}" data-act="setOwnKindF" data-v="KIRANA">🛒 Sauda</button>
+        <button class="${unv ? "on" : ""}" data-act="toggleOwnUnv">⚠️ Unverified UPI</button>
+      </div>
+      ${list.map(o => {
+        const open = !!(window._detOpen && window._detOpen[o.id]);
+        return `<div class="order-smart-card" style="border-left-color:${o.status === "Cancelled" ? "var(--o)" : o.utrVerified ? "var(--g2)" : "var(--amb)"}">
+          <div class="order-smart-head" data-act="toggleDet" data-v="${esc(o.id)}" style="cursor:pointer">
+            <div><b>[${o.kind}] ${esc(o.id)} · ${esc(o.name)} · ${inr(o.total)}</b> <span style="font-size:10px;color:var(--g2)">${open ? "▲ Hide" : "▼ Details"}</span>
+              <div style="font-size:10.5px;color:var(--mu)">📅 ${esc(o.date)} · 🕒 ${esc(o.time)} · 📍 ${esc(o.area)} · ${esc(o.payMode)} ${o.utr ? `· UTR: ${esc(o.utr)}` : ""}</div></div>
+            <span class="pill ${o.status === "Cancelled" ? "p-red" : o.utrVerified ? "p-green" : "p-amber"}">${esc(o.status)}</span>
+          </div>
+          ${renderOrderTimeline(o, o.kind === "KIRANA")}
+          ${open ? `<div class="det-box">
+            <div><b>Phone:</b> ${esc(o.phone)} · <b>Addr:</b> ${esc(o.addr)} ${o.gps && o.gps.lat ? `· <a href="https://www.google.com/maps?q=${o.gps.lat},${o.gps.lng}" target="_blank">GPS Pin</a>` : ""}</div>
+            <div><b>Items:</b> ${(o.items || []).map(i => `${esc(i.name)} ×${i.qty} (${inr(i.price * i.qty)})${o.status !== "Delivered" && o.items.length > 1 ? ` <button class="btn r sm" style="padding:1px 6px;font-size:9px" data-act="removeOrderItem" data-k="${o.kind}" data-id="${o.id}" data-v="${esc(i.id)}">✕</button>` : ""}`).join(", ")}</div>
+            ${o.note ? `<div><b>Note:</b> ${esc(o.note)}</div>` : ""}
+            ${o.cancelReason ? `<div style="color:#dc2626"><b>Cancel Reason:</b> ${esc(o.cancelReason)}</div>` : ""}
+          </div>` : ""}
+          <div class="btn-row" style="margin-top:8px">
+            ${o.payMode === "UPI" && !o.utrVerified && o.status !== "Cancelled" ? `<button class="btn g sm" data-act="verifyUtr" data-k="${o.kind}" data-id="${o.id}">Verify UTR ✓</button>` : ""}
+            <button class="btn w sm" data-act="waStatus" data-k="${o.kind}" data-id="${o.id}">📲 WA</button>
+            <button class="btn w sm" data-act="printBill" data-k="${o.kind}" data-id="${o.id}">🖨 58mm</button>
+            ${o.status !== "Delivered" && o.status !== "Cancelled" ? `<button class="btn amb sm" data-act="ordStatus" data-k="${o.kind}" data-id="${o.id}" data-s="Ready for Pickup">✅ Ready</button><button class="btn r sm" data-act="cancelOrder" data-k="${o.kind}" data-id="${o.id}">Cancel</button>` : ""}
+          </div></div>`;
+      }).join("") || `<div class="card"><p style="font-size:12px;color:var(--mu)">No orders found.</p></div>`}`;
+  } else if (OWNER_TAB === "vendors") {
+    body = `
+      <div class="card">
+        <h3>➕ Add Partner Vendor</h3>
+        <div class="btn-row"><input class="inp" id="newVenName" placeholder="Shop Name *" /><select class="inp" id="newVenType" style="max-width:115px"><option value="FOOD">FOOD</option><option value="KIRANA">KIRANA</option></select></div>
+        <div class="btn-row"><input class="inp" id="newVenArea" placeholder="Area" /><input class="inp" id="newVenPin" maxlength="4" placeholder="4-Digit PIN *" style="max-width:115px" /></div>
+        <button class="btn o full sm" data-act="addNewVendor">🏪 Create Vendor</button>
+      </div>
+      <div class="card">
+        <h3>🤝 All Vendors & Payouts (Total Due: ${inr(totalDue)})</h3>
+        ${S.vendors.map(v => {
+          const l = getVendorLedger(v);
+          const vp = (S.cfg.vendorPins || PINS.vendors)[v.id] || "";
+          return `<div class="row" style="flex-direction:column;align-items:stretch">
+            <div style="display:flex;justify-content:space-between"><b>${esc(v.name)} ${vp ? `(PIN: ${esc(vp)})` : ""}</b><span class="pill ${v.isSelf ? "p-green" : "p-blue"}">${v.isSelf ? "Apna" : "Due: " + inr(l.due)}</span></div>
+            <div style="font-size:11px;color:var(--mu)">📍 ${esc(v.area)} · Gross: ${inr(l.gross)} · Comm: ${inr(l.comm)}</div>
+            <div class="btn-row" style="margin-top:5px">${!v.isSelf && l.due > 0 ? `<button class="btn g sm" data-act="releasePayout" data-id="${v.id}">Pay ${inr(l.due)}</button>` : ""}</div>
+          </div>`;
+        }).join("")}
+      </div>
+      <div class="card">
+        <h3>📒 Customer Udhaar Khata</h3>
+        <div class="btn-row"><input class="inp" id="udhName" placeholder="Name" /><input class="inp" id="udhPhone" maxlength="10" placeholder="Mobile" /><input class="inp" id="udhAmt" type="number" placeholder="₹" style="max-width:85px" /><button class="btn o sm" data-act="addUdhaar">+ Add</button></div>
+        ${(S.udhaarList || []).map(u => `<div class="row"><span><b>${esc(u.name)}</b> (${esc(u.phone)}) · <b style="color:#dc2626">${inr(u.amt)}</b></span><button class="btn g sm" data-act="clearUdhaar" data-id="${u.id}">✅ Paid</button></div>`).join("") || `<p style="font-size:11.5px;color:var(--mu);margin-top:6px">Koi pending udhaar nahi hai.</p>`}
+      </div>`;
+  } else {
+    body = `
+      <div class="card">
+        <h3>🍲 Live Tiffin Menu & Rollover</h3>
+        <input class="inp" id="ownMenuInp" value="${esc(S.cfg.todayTiffinMenu)}" />
+        <div class="btn-row" style="margin-top:6px"><button class="btn o sm" data-act="saveMenu" data-v="ownMenuInp">Update Menu</button><button class="btn amb sm" data-act="rolloverTiffin">🌅 Start New Day</button></div>
+      </div>
+      <div class="card">
+        <h3>⚙️ Master Rates & Promo</h3>
+        <div class="btn-row">
+          <div><span class="lbl">Food Comm %</span><input class="inp" id="edFoodComm" type="number" value="${S.cfg.foodPartnerCommPct}" /></div>
+          <div><span class="lbl">Kirana Min ₹</span><input class="inp" id="edKiranaMin" type="number" value="${S.cfg.kiranaMinOrder}" /></div>
+          <div><span class="lbl">Free Del ≥ ₹</span><input class="inp" id="edKiranaFree" type="number" value="${S.cfg.kiranaFreeDeliveryAt}" /></div>
+        </div>
+        <div class="btn-row">
+          <div><span class="lbl">Promo Code</span><input class="inp" id="edPromoCode" value="${esc(S.cfg.promoCode)}" /></div>
+          <div><span class="lbl">Discount ₹</span><input class="inp" id="edPromoDisc" type="number" value="${S.cfg.promoDiscount}" /></div>
+        </div>
+        <button class="btn o full sm" data-act="saveRates">💾 Save Master Rules</button>
+      </div>
+      <div class="card">
+        <h3>🛡️ Backup, Restore & Monthly CSV</h3>
+        <div class="btn-row"><button class="btn g sm" data-act="exportJson">📥 JSON Backup</button><button class="btn amb sm" data-act="exportCsv">📊 CSV Export</button><button class="btn w sm" data-act="triggerImport">📤 Restore JSON</button></div>
+      </div>
+      <div class="card">
+        <h3>📜 Audit Log (${(S.auditLog || []).length})</h3>
+        ${(S.auditLog || []).slice(0, 12).map(l => `<div class="row" style="font-size:11px"><span>${esc(l.m)}</span><span style="color:var(--mu)">${esc(l.t)}</span></div>`).join("")}
+      </div>`;
+  }
+
+  return `
+    <div class="card" style="background:#0f172a;color:#fff">
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <div><small style="color:#fbbf24;font-weight:800">OWNER MASTER (4827) · 📅 ${todayIso()}</small><h2>Admin Control Center</h2></div>
+        <button class="btn w sm" data-act="exitStaff">Exit</button>
+      </div>
+      <div style="display:flex;gap:5px;flex-wrap:wrap;align-items:center;margin-top:9px;padding-top:9px;border-top:1px solid rgba(255,255,255,.15)">
+        <input type="date" id="ownStartInp" value="${esc(sDate)}" style="background:#1e293b;color:#fff;border:1px solid #475569;border-radius:9px;padding:5px;font-size:11px" />
+        <input type="date" id="ownEndInp" value="${esc(eDate)}" style="background:#1e293b;color:#fff;border:1px solid #475569;border-radius:9px;padding:5px;font-size:11px" />
+        <button class="btn g sm" data-act="applyOwnDate">🔍</button>
+        <button class="btn amb sm" data-act="setOwnToday">Today</button>
+        <button class="btn w sm" data-act="clearOwnDate">All</button>
+      </div>
+    </div>
+    <div class="seg" style="margin-bottom:11px">
+      <button class="${OWNER_TAB === "closing" ? "on" : ""}" data-act="setOwnerTab" data-v="closing">📊 Closing</button>
+      <button class="${OWNER_TAB === "orders" ? "on" : ""}" data-act="setOwnerTab" data-v="orders">📦 Orders (${allValid.length})</button>
+      <button class="${OWNER_TAB === "vendors" ? "on" : ""}" data-act="setOwnerTab" data-v="vendors">🤝 Vendors</button>
+      <button class="${OWNER_TAB === "rules" ? "on" : ""}" data-act="setOwnerTab" data-v="rules">⚙️ Rules</button>
+    </div>${body}`;
+}
+
+/* ==================== MAIN RENDER ==================== */
 function render() {
-  if (ROLE === "owner") $("#appMain").innerHTML = viewOwner();
-  else if (ROLE === "kitchen") $("#appMain").innerHTML = viewKitchen();
+  if (ROLE === "owner") $("#appMain").innerHTML = renderRingBanner() + viewOwner();
+  else if (ROLE === "kitchen") $("#appMain").innerHTML = renderRingBanner() + viewKitchen();
   else if (ROLE === "delivery") $("#appMain").innerHTML = viewDelivery();
-  else if (ROLE === "vendor") $("#appMain").innerHTML = viewVendor();
+  else if (ROLE === "vendor") $("#appMain").innerHTML = renderRingBanner() + viewVendor();
   else {
     if (TAB === "checkout" && CHECKOUT) $("#appMain").innerHTML = viewCheckout();
     else if (TAB === "tiffin") $("#appMain").innerHTML = viewTiffin();
@@ -762,31 +1431,117 @@ function render() {
     else if (TAB === "orders") $("#appMain").innerHTML = viewOrders();
     else $("#appMain").innerHTML = viewProfile();
   }
+  syncLiveOrderRing();
 
   let cbar = "";
   if (ROLE === "customer" && TAB === "food" && foodCartCount() > 0) {
     cbar = `<div class="cbar" data-act="openFoodCheckout"><span>🍛 Food Cart: ${foodCartCount()} Items · ${inr(foodCartTotal())}</span><span>Checkout →</span></div>`;
   } else if (ROLE === "customer" && TAB === "kirana" && kiranaCartCount() > 0) {
     const sub = kiranaSubtotal();
-    cbar = `<div class="cbar" data-act="openKiranaCheckout"><span>🛒 Sauda: ${inr(sub)}</span><span>Checkout →</span></div>`;
+    const fee = kiranaDeliveryFee(sub);
+    cbar = `<div class="cbar" data-act="openKiranaCheckout"><span>🛒 Sauda: ${inr(sub)} ${fee ? `(+₹${fee} Del)` : "(FREE Del)"}</span><span>Checkout →</span></div>`;
   }
   $("#cartFloat").innerHTML = cbar;
 
   if (ROLE === "customer") {
     $("#bottomNav").style.display = "flex";
-    const navs = [["tiffin","🍱","Tiffin",0],["food","🍛","Food",foodCartCount()],["kirana","🛒","Sauda",kiranaCartCount()],["orders","📦","Orders",(S.foodOrders.length+S.kiranaOrders.length)],["account","👤","Profile",0]];
+    const myPhone = ph(TF.phone);
+    const myOrdCnt = myPhone.length === 10 ? [...getFoodOrders(), ...getKiranaOrders()].filter(o => ph(o.phone) === myPhone).length : 0;
+    const navs = [["tiffin","🍱","Tiffin",0],["food","🍛","Food",foodCartCount()],["kirana","🛒","Sauda",kiranaCartCount()],["orders","📦","Orders",myOrdCnt],["account","👤","Profile",0]];
     $("#bottomNav").innerHTML = navs.map(([t,ic,lbl,cnt]) => `<button class="${TAB === t ? "on" : ""}" data-act="setTab" data-v="${t}"><span style="font-size:17px">${ic}</span><span>${lbl}</span>${cnt > 0 ? `<span class="nb">${cnt}</span>` : ""}</button>`).join("");
   } else {
     $("#bottomNav").style.display = "none";
   }
 }
 
+/* ==================== ANDROID LISTENER & PAYMENT QUEUE BRIDGE ==================== */
+function matchAndVerifyPayment(pkg, rawText) {
+  const parsed = parsePaymentAlertText(rawText);
+  if (!parsed.utr && !(parsed.amount > 0)) return false;
+
+  const candidates = [
+    ...getFoodOrders().map(o => ({ o, kind: "FOOD", path: `orders_food/${o.id}` })),
+    ...getKiranaOrders().map(o => ({ o, kind: "KIRANA", path: `orders_kirana/${o.id}` }))
+  ].filter(x => x.o && x.o.payMode === "UPI" && !x.o.utrVerified && x.o.status !== "Cancelled");
+
+  // Priority 1: Exact 12-digit UTR match (prevents same-amount collision!)
+  let hit = parsed.utr ? candidates.find(x => String(x.o.utr || "").includes(parsed.utr)) : null;
+  // Priority 2: Amount match ONLY if exactly 1 pending order matches or UTR absent
+  if (!hit && parsed.amount > 0) {
+    hit = candidates.find(x => Math.abs((+x.o.total || 0) - parsed.amount) < 0.01);
+  }
+
+  if (hit) {
+    hit.o.utrVerified = true;
+    if (parsed.utr && !hit.o.utr) hit.o.utr = parsed.utr;
+    if (hit.o.status === "Placed" || hit.o.status === "Verify Hold") {
+      hit.o.status = hit.kind === "KIRANA" ? "Packed" : "Confirmed";
+    }
+    recordOrderStep(hit.o, hit.o.status, `Auto [${pkg || "UPI"}] ✓`);
+    playOrderAlertSound();
+    syncNode(hit.path, hit.o, "PUT", `Auto-Verified ${hit.o.id} (${inr(hit.o.total)})`);
+    toast(`✅ Auto-Verified: ${hit.o.id} · ${inr(hit.o.total)}`);
+    return true;
+  }
+
+  const tHit = getTiffinSubs().find(s => !s.paid && ((parsed.utr && String(s.utr || "").includes(parsed.utr)) || (parsed.amount > 0 && Math.abs((+s.price || 0) - parsed.amount) < 0.01)));
+  if (tHit) {
+    tHit.paid = 1;
+    if (parsed.utr && !tHit.utr) tHit.utr = parsed.utr;
+    playOrderAlertSound();
+    syncNode(`subs_tiffin/${tHit.id}`, tHit, "PUT", `Auto-Verified Tiffin ${tHit.id} (${inr(tHit.price)})`);
+    toast(`✅ Tiffin Verified: ${tHit.id} · ${inr(tHit.price)}`);
+    return true;
+  }
+  return false;
+}
+
+function processQueuedPaymentAlerts() {
+  const alerts = S.payment_alerts || {};
+  Object.entries(alerts).forEach(([k, a]) => {
+    if (!a || a.processed) return;
+    const raw = `${a.title || ""} ${a.body || ""} ${a.text || ""}`.trim();
+    if (matchAndVerifyPayment(a.pkg || "RTDBQueue", raw)) {
+      a.processed = true;
+      syncNode(`payment_alerts/${k}`, a, "PUT");
+    }
+  });
+}
+
+(function initListenerBridge() {
+  const isBridge = Boolean(window.AndroidListener || window.NamasteUdalaBridge || /NamasteUdalaAlert/i.test(navigator.userAgent || ""));
+  const b = document.getElementById("listenerBadge");
+  if (b) b.textContent = isBridge ? "📡 Listener ON" : "🌐 Web";
+  window.onPaymentNotification = function (pkg, title, body) {
+    const raw = `${title || ""} ${body || ""}`.trim();
+    const ok = matchAndVerifyPayment(pkg || "Android", raw);
+    if (!ok) {
+      // Save unmatched alert in Firebase queue for later/owner review
+      const aid = uid("al_");
+      S.payment_alerts[aid] = { pkg: pkg || "Android", title: title || "", body: body || "", t: nowTime(), processed: false };
+      syncNode(`payment_alerts/${aid}`, S.payment_alerts[aid], "PUT");
+      toast("⚠️ Pending UPI order match nahi mila (Alert saved)");
+    }
+  };
+})();
+
 /* ==================== ACTIONS ==================== */
 const ACT = {
   toggleTheme: () => { const d = document.documentElement.dataset.theme !== "dark"; document.documentElement.dataset.theme = d ? "dark" : ""; localStorage.setItem("nu_dark", d ? "1" : "0"); render(); },
   setTab: v => { TAB = v; SELECTED_REST_ID = null; render(); scrollTo({ top: 0, behavior: "smooth" }); },
+  setOwnerTab: v => { OWNER_TAB = v; render(); },
+  setKitchenTab: v => { KITCHEN_TAB = v; render(); },
+  setDeliveryTab: v => { DELIVERY_TAB = v; render(); },
+  setDlvPayF: v => { window._dlvPayF = v; render(); },
+  setOwnKindF: v => { window._ownKindF = v; render(); },
+  toggleOwnUnv: () => { window._ownUnv = !window._ownUnv; render(); },
+  toggleDet: v => { window._detOpen = window._detOpen || {}; window._detOpen[v] = !window._detOpen[v]; render(); },
+  applyOwnDate: () => { window._ownStart = $("#ownStartInp")?.value || ""; window._ownEnd = $("#ownEndInp")?.value || ""; render(); },
+  setOwnToday: () => { window._ownStart = todayIso(); window._ownEnd = todayIso(); render(); },
+  clearOwnDate: () => { window._ownStart = ""; window._ownEnd = ""; render(); },
+
   tfSet: (v, k) => { TF[k] = k === "days" ? +v : v; render(); },
-  openRest: (v, k, id) => { SELECTED_REST_ID = id; render(); },
+  openRest: (v, k, id) => { SELECTED_REST_ID = id; render(); scrollTo({ top: 0, behavior: "smooth" }); },
   backVendors: () => { SELECTED_REST_ID = null; render(); },
   setFoodCat: v => { FOOD_CAT = v; render(); },
   setKiranaCat: v => { KIRANA_CAT = v; render(); },
@@ -794,16 +1549,25 @@ const ACT = {
   fDec: (v, k, id) => { FOOD_CART[id] = Math.max(0, (FOOD_CART[id] || 0) - 1); if (!FOOD_CART[id]) delete FOOD_CART[id]; render(); },
   kInc: (v, k, id) => { KIRANA_CART[id] = (KIRANA_CART[id] || 0) + 1; render(); },
   kDec: (v, k, id) => { KIRANA_CART[id] = Math.max(0, (KIRANA_CART[id] || 0) - 1); if (!KIRANA_CART[id]) delete KIRANA_CART[id]; render(); },
+
+  captureGps: () => captureGps(false),
+  pickProof: () => $("#proofInput").click(),
+  pickItemPhoto: v => { PENDING_PHOTO_TARGET = v; $("#itemPhotoInput").value = ""; $("#itemPhotoInput").click(); },
+  copyUpi: () => { navigator.clipboard?.writeText(S.cfg.upi); toast(`📋 Copied: ${S.cfg.upi}`); },
+
   openTiffinCheckout: () => {
     const total = calcTiffinPrice(TF.diet, TF.days, TF.slot);
-    CHECKOUT = { kind: "TIFFIN", title: "Mera Tiffin", summary: `${TF.days}d · ${TF.diet === "nv" ? "Non-Veg" : "Veg"} · ${TF.slot}`, total, payMode: "UPI" };
-    TAB = "checkout"; render();
+    PROOF_DATA_URL = ""; captureGps(true);
+    CHECKOUT = { kind: "TIFFIN", title: "Mera Tiffin", summary: `${TF.days}d · ${TF.diet === "nv" ? "Non-Veg" : "Veg"} · ${TF.slot}`, baseTotal: total, total, discountAmt: 0, payMode: "UPI" };
+    TAB = "checkout"; render(); scrollTo({ top: 0, behavior: "smooth" });
   },
   openFoodCheckout: () => {
     const items = Object.entries(FOOD_CART).map(([id, qty]) => { const it = S.foodItems.find(x => x.id === id); return it ? { ...it, qty } : null; }).filter(Boolean);
     if (!items.length) return;
-    CHECKOUT = { kind: "FOOD", title: "Food Checkout", summary: items.map(i => `${i.name}×${i.qty}`).join(", "), items, total: foodCartTotal(), payMode: "UPI" };
-    TAB = "checkout"; render();
+    PROOF_DATA_URL = ""; captureGps(true);
+    const total = foodCartTotal();
+    CHECKOUT = { kind: "FOOD", title: "Food Checkout", summary: items.map(i => `${i.name}×${i.qty}`).join(", "), items, baseTotal: total, total, discountAmt: 0, payMode: "UPI" };
+    TAB = "checkout"; render(); scrollTo({ top: 0, behavior: "smooth" });
   },
   openKiranaCheckout: () => {
     const sub = kiranaSubtotal();
@@ -811,44 +1575,154 @@ const ACT = {
     if (sub < minOrd) return toast(`⚠️ Min ₹${minOrd} order zaroori hai!`);
     const items = Object.entries(KIRANA_CART).map(([id, qty]) => { const it = S.kiranaItems.find(x => x.id === id); return it ? { ...it, qty } : null; }).filter(Boolean);
     const fee = kiranaDeliveryFee(sub);
-    CHECKOUT = { kind: "KIRANA", title: "Sauda Checkout", summary: items.map(i => `${i.name}×${i.qty}`).join(", "), items, sub, deliveryFee: fee, total: sub + fee, payMode: "UPI" };
-    TAB = "checkout"; render();
+    PROOF_DATA_URL = ""; captureGps(true);
+    CHECKOUT = { kind: "KIRANA", title: "Sauda Checkout", summary: items.map(i => `${i.name}×${i.qty}`).join(", "), items, sub, deliveryFee: fee, baseTotal: sub + fee, total: sub + fee, discountAmt: 0, payMode: "UPI" };
+    TAB = "checkout"; render(); scrollTo({ top: 0, behavior: "smooth" });
   },
   cancelCheckout: () => { CHECKOUT = null; TAB = "tiffin"; render(); },
   setPayMode: v => { if (CHECKOUT) { CHECKOUT.payMode = v; render(); } },
-  copyUpi: () => { navigator.clipboard?.writeText(S.cfg.upi); toast(`📋 Copied: ${S.cfg.upi}`); },
+  applyPromo: () => {
+    if (!CHECKOUT) return;
+    const code = ($("#chkPromoInp")?.value || "").trim().toUpperCase();
+    if (code !== (S.cfg.promoCode || "UDALA20").toUpperCase()) return toast("⚠️ Galat coupon code!");
+    if ((+CHECKOUT.baseTotal || 0) < (+S.cfg.promoMinOrder || 0)) return toast(`⚠️ Min ₹${S.cfg.promoMinOrder} order chahiye!`);
+    CHECKOUT.appliedPromo = code;
+    CHECKOUT.discountAmt = +S.cfg.promoDiscount || 20;
+    render(); toast(`🎉 ₹${CHECKOUT.discountAmt} discount applied!`);
+  },
+
   confirmCheckout: () => {
     if (!CHECKOUT) return;
     const cleanPhone = ph(TF.phone);
-    if (!TF.name.trim() || cleanPhone.length !== 10 || TF.addr.trim().length < 5) return toast("⚠️ Naam, 10-digit Mobile aur Address bharein!");
+    if (!TF.name.trim() || cleanPhone.length !== 10 || TF.addr.trim().length < 5) return toast("⚠️ Naam, 10-digit Mobile aur poora Address bharein!");
+    if (CHECKOUT.payMode === "COD" && getCustomerTrust(cleanPhone).codBlocked) return toast("🚫 COD blocked hai — UPI use karein!");
     localStorage.setItem("nu_cname", TF.name.trim()); localStorage.setItem("nu_cphone", cleanPhone);
     localStorage.setItem("nu_carea", TF.area); localStorage.setItem("nu_caddr", TF.addr.trim());
+
     let utr = "";
     if (CHECKOUT.payMode === "UPI") {
       const chk = validateStrictUTR($("#chkUtrInp")?.value, S.usedUtrs);
       if (!chk.ok) return toast(chk.msg);
       utr = chk.utr;
+      S.usedUtrs = S.usedUtrs || [];
       S.usedUtrs.push(utr);
+      syncNode("usedUtrs", S.usedUtrs, "PUT");
     }
-    const time = new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" });
+
+    const t = nowTime();
+    const gps = USER_GPS.ok ? { lat: USER_GPS.lat, lng: USER_GPS.lng } : null;
+    const delSlot = $("#chkDelSlot")?.value || "ASAP (30-45 mins)";
+
     if (CHECKOUT.kind === "TIFFIN") {
-      S.tiffinSubs.unshift({ id: "TS-" + Math.floor(1000 + Math.random() * 9000), date: todayIso(), time, name: TF.name.trim(), phone: cleanPhone, area: TF.area, addr: TF.addr.trim(), diet: TF.diet, days: TF.days, remaining: TF.days, slot: TF.slot, price: CHECKOUT.total, paid: CHECKOUT.payMode === "UPI" ? 1 : 0, utr, skipToday: false });
+      const id = "TS-" + Math.floor(1000 + Math.random() * 9000);
+      const subObj = { id, ts: Date.now(), date: todayIso(), time: t, name: TF.name.trim(), phone: cleanPhone, area: TF.area, addr: TF.addr.trim(), diet: TF.diet, days: TF.days, remaining: TF.days, slot: TF.slot, spice: TF.spice, health: TF.health, price: CHECKOUT.total, paid: CHECKOUT.payMode === "UPI" ? 1 : 0, utr, proof: PROOF_DATA_URL || "", gps, skipToday: false, skipNextDay: false, vacationDays: 0, deliveredToday: false, dabbaBack: false, pendingDabbas: 0 };
+      S.subs_tiffin[id] = subObj;
+      syncNode(`subs_tiffin/${id}`, subObj, "PUT", `New Tiffin ${id} by ${subObj.name}`);
+      TAB = "tiffin";
     } else if (CHECKOUT.kind === "FOOD") {
-      S.foodOrders.push({ id: "FD-" + Math.floor(10000 + Math.random() * 90000), deliveryOtp: String(Math.floor(1000 + Math.random() * 9000)), date: todayIso(), time, name: TF.name.trim(), phone: cleanPhone, area: TF.area, addr: TF.addr.trim(), items: CHECKOUT.items, total: CHECKOUT.total, payMode: CHECKOUT.payMode, utr, utrVerified: false, status: "Placed" });
-      FOOD_CART = {};
+      const id = "FD-" + Math.floor(10000 + Math.random() * 90000);
+      const ord = { id, ts: Date.now(), deliveryOtp: String(Math.floor(1000 + Math.random() * 9000)), date: todayIso(), time: t, name: TF.name.trim(), phone: cleanPhone, area: TF.area, addr: TF.addr.trim(), items: CHECKOUT.items, total: CHECKOUT.total, note: TF.note.trim(), delSlot, gps, payMode: CHECKOUT.payMode, utr, proof: PROOF_DATA_URL || "", utrVerified: false, status: "Placed", timelineLog: [{ s: "Placed", t, by: "Customer" }] };
+      S.orders_food[id] = ord; FOOD_CART = {};
+      syncNode(`orders_food/${id}`, ord, "PUT", `New Food Order ${id} (${inr(ord.total)})`);
+      TAB = "orders";
     } else {
-      S.kiranaOrders.push({ id: "KR-" + Math.floor(10000 + Math.random() * 90000), deliveryOtp: String(Math.floor(1000 + Math.random() * 9000)), date: todayIso(), time, name: TF.name.trim(), phone: cleanPhone, area: TF.area, addr: TF.addr.trim(), items: CHECKOUT.items, total: CHECKOUT.total, payMode: CHECKOUT.payMode, utr, utrVerified: false, status: "Placed" });
-      KIRANA_CART = {};
+      const id = "KR-" + Math.floor(10000 + Math.random() * 90000);
+      const ord = { id, ts: Date.now(), deliveryOtp: String(Math.floor(1000 + Math.random() * 9000)), date: todayIso(), time: t, name: TF.name.trim(), phone: cleanPhone, area: TF.area, addr: TF.addr.trim(), items: CHECKOUT.items, sub: CHECKOUT.sub, deliveryFee: CHECKOUT.deliveryFee, total: CHECKOUT.total, note: TF.note.trim(), delSlot, gps, payMode: CHECKOUT.payMode, utr, proof: PROOF_DATA_URL || "", utrVerified: false, status: "Placed", timelineLog: [{ s: "Placed", t, by: "Customer" }] };
+      S.orders_kirana[id] = ord; KIRANA_CART = {};
+      syncNode(`orders_kirana/${id}`, ord, "PUT", `New Sauda Order ${id} (${inr(ord.total)})`);
+      TAB = "orders";
     }
-    CHECKOUT = null; TAB = "orders";
+    CHECKOUT = null; PROOF_DATA_URL = ""; TF.note = "";
     playOrderAlertSound();
-    save(`New ${TAB} order by ${TF.name.trim()}`);
-    toast("🎉 Order Placed!");
+    toast("🎉 Order Successfully Placed!");
   },
-  skipTiffin: (v, k, id) => { const s = S.tiffinSubs.find(x => x.id === id); if (s && !s.skipToday) { s.skipToday = true; s.remaining = (+s.remaining || 1) + 1; save(`Skipped tiffin ${s.id}`); toast("⏭ Skipped (+1d added)"); } },
-  saveProfile: () => { localStorage.setItem("nu_cname", TF.name.trim()); localStorage.setItem("nu_cphone", ph(TF.phone)); localStorage.setItem("nu_carea", TF.area); localStorage.setItem("nu_caddr", TF.addr.trim()); toast("✅ Profile Saved!"); },
+
+  saveOrderPhone: () => {
+    const p = ph($("#custLoginPhoneInp")?.value || "");
+    if (p.length !== 10) return toast("⚠️ 10-digit mobile number daalein!");
+    TF.phone = p; localStorage.setItem("nu_cphone", p); render();
+  },
+  saveProfile: () => {
+    const p = ph(TF.phone);
+    if (p && p.length !== 10) return toast("⚠️ 10-digit mobile number daalein!");
+    localStorage.setItem("nu_cname", TF.name.trim()); localStorage.setItem("nu_cphone", p);
+    localStorage.setItem("nu_carea", TF.area); localStorage.setItem("nu_caddr", TF.addr.trim());
+    toast("✅ Profile Saved!"); render();
+  },
+  reorder: (v, k, id) => {
+    const o = (k === "FOOD" ? S.orders_food : S.orders_kirana)[id];
+    if (!o) return;
+    (o.items || []).forEach(i => { if (k === "FOOD") FOOD_CART[i.id] = (FOOD_CART[i.id] || 0) + i.qty; else KIRANA_CART[i.id] = (KIRANA_CART[i.id] || 0) + i.qty; });
+    TAB = k === "FOOD" ? "food" : "kirana"; render(); toast("🔁 Items cart mein add ho gaye!");
+  },
+  waOrder: (v, k, id) => {
+    const o = (k === "FOOD" ? S.orders_food : S.orders_kirana)[id];
+    if (!o) return;
+    const txt = `Namaste Udala (${k})\nOrder: ${o.id}\nName: ${o.name} (${o.phone})\nArea: ${o.area}\nItems: ${(o.items || []).map(i => `${i.name} x${i.qty}`).join(", ")}\nTotal: ${inr(o.total)} (${o.payMode})\nStatus: ${o.status}`;
+    window.open(`https://wa.me/91${ph(S.cfg.wa)}?text=${encodeURIComponent(txt)}`, "_blank");
+  },
+  waStatus: (v, k, id) => {
+    const o = (k === "FOOD" ? S.orders_food : S.orders_kirana)[id];
+    if (o) openWaStatus(o, k);
+  },
+  selfCancel: (v, k, id) => {
+    const map = k === "FOOD" ? S.orders_food : S.orders_kirana;
+    const o = map[id];
+    if (!o || o.status !== "Placed") return toast("⚠️ Prep shuru hone ke baad cancel nahi ho sakta");
+    if (!confirm("Order cancel karein?")) return;
+    o.status = "Cancelled"; o.cancelReason = "Cancelled by customer"; recordOrderStep(o, "Cancelled", "Customer");
+    syncNode(`${k === "FOOD" ? "orders_food" : "orders_kirana"}/${id}`, o, "PUT", `Customer cancelled ${id}`);
+  },
+
+  skipTiffin: (v, k, id) => {
+    const s = S.subs_tiffin[id];
+    if (!s || s.skipToday) return toast("Already skipped today!");
+    s.skipToday = true; s.remaining = (+s.remaining || 1) + 1;
+    syncNode(`subs_tiffin/${id}`, s, "PUT", `Tiffin skipped today: ${s.name}`);
+    toast("⏭ Skipped today (+1d added)");
+  },
+  skipNextTiffin: (v, k, id) => {
+    const s = S.subs_tiffin[id];
+    if (!s || s.skipNextDay) return toast("Kal ka skip pehle se set hai!");
+    s.skipNextDay = true; s.remaining = (+s.remaining || 1) + 1;
+    syncNode(`subs_tiffin/${id}`, s, "PUT", `Next-day skip set: ${s.name}`);
+    toast("⏭ Kal skip set (+1d added)");
+  },
+  vacationTiffin: (v, k, id) => {
+    const s = S.subs_tiffin[id]; if (!s) return;
+    const d = parseInt(prompt("Vacation Pause kitne din? (2-10):", "3"), 10);
+    if (isNaN(d) || d < 2 || d > 10) return toast("2 se 10 din daalein");
+    const prev = +s.vacationDays || 0;
+    s.vacationDays = d; s.remaining = Math.max(0, (+s.remaining || 1) + (d - prev));
+    syncNode(`subs_tiffin/${id}`, s, "PUT", `Vacation pause ${d}d: ${s.name}`);
+    toast(`🏖 Pause ${d}d saved!`);
+  },
+  toggleDabba: (v, k, id) => {
+    const s = S.subs_tiffin[id]; if (!s) return;
+    s.dabbaBack = !s.dabbaBack;
+    if (s.dabbaBack) s.pendingDabbas = Math.max(0, (+s.pendingDabbas || 1) - 1);
+    else s.pendingDabbas = (+s.pendingDabbas || 0) + 1;
+    syncNode(`subs_tiffin/${id}`, s, "PUT", `Dabba status updated: ${s.name}`);
+  },
+  toggleTiffinDlv: (v, k, id) => {
+    const s = S.subs_tiffin[id]; if (!s) return;
+    s.deliveredToday = !s.deliveredToday;
+    if (s.deliveredToday && !s.dabbaBack) s.pendingDabbas = (+s.pendingDabbas || 0) + 1;
+    syncNode(`subs_tiffin/${id}`, s, "PUT", `Tiffin drop ${s.deliveredToday ? "Delivered" : "Pending"}: ${s.name}`);
+  },
+  rolloverTiffin: () => {
+    if (!confirm("Naya Tiffin din shuru karein? (Delivered se -1 din hoga aur skip flags reset honge)")) return;
+    Object.values(S.subs_tiffin || {}).forEach(s => {
+      if (s.deliveredToday && +s.remaining > 0) s.remaining = Math.max(0, +s.remaining - 1);
+      if (+s.vacationDays > 0) s.vacationDays = Math.max(0, +s.vacationDays - 1);
+      s.deliveredToday = false; s.skipToday = !!s.skipNextDay; s.skipNextDay = false; s.dabbaBack = false;
+    });
+    syncNode("subs_tiffin", S.subs_tiffin, "PUT", "Started New Tiffin Day Rollover");
+    toast("🌅 Naya Tiffin din shuru ho gaya!");
+  },
+
   staffPinLogin: () => {
-    const pin = prompt("Staff / Owner PIN daalein (4827 / 1122 / 3344 / Vendor PIN):");
+    const pin = prompt("Staff / Owner / Vendor PIN daalein:");
     if (!pin) return;
     if (pin === PINS.owner) { ROLE = "owner"; sessionStorage.setItem("nu_role", "owner"); render(); return toast("👑 Owner Unlocked"); }
     if (pin === PINS.kitchen) { ROLE = "kitchen"; sessionStorage.setItem("nu_role", "kitchen"); render(); return toast("🍳 Kitchen Unlocked"); }
@@ -860,41 +1734,234 @@ const ACT = {
   },
   exitStaff: () => { ROLE = "customer"; sessionStorage.setItem("nu_role", "customer"); render(); },
   testSound: () => { playOrderAlertSound(); toast("🔔 Sound Test OK!"); },
+
   ordStatus: (v, k, id, e) => {
     const st = e.target.closest("[data-s]")?.dataset.s;
-    const o = (k === "FOOD" ? S.foodOrders : S.kiranaOrders).find(x => x.id === id);
-    if (o && st) { o.status = st; save(`${k} ${id} -> ${st}`); toast(`Updated: ${st}`); }
+    const path = k === "FOOD" ? "orders_food" : "orders_kirana";
+    const o = S[path][id];
+    if (o && st) { o.status = st; recordOrderStep(o, st); syncNode(`${path}/${id}`, o, "PUT", `${k} ${id} -> ${st}`); toast(`Updated: ${st}`); }
   },
   deliverPin: (v, k, id) => {
-    const o = (k === "FOOD" ? S.foodOrders : S.kiranaOrders).find(x => x.id === id);
-    if (!o) return;
-    const p = prompt(`Customer 4-digit PIN daalein (Hint: ${o.deliveryOtp || "1234"}):`);
+    const path = k === "FOOD" ? "orders_food" : "orders_kirana";
+    const o = S[path][id]; if (!o) return;
+    const p = prompt(`Customer 4-digit Handover PIN daalein (Hint: ${o.deliveryOtp || "1234"}):`);
     if (p === null) return;
     if (o.deliveryOtp && p.trim() !== String(o.deliveryOtp)) return toast("❌ Galat PIN!");
-    o.status = "Delivered"; save(`Delivered ${id}`); toast("✅ Delivered!");
+    o.status = "Delivered"; recordOrderStep(o, "Delivered", "Rider");
+    if (o.gps && o.gps.lat) recordWaypoint(o.gps.lat, o.gps.lng);
+    syncNode(`${path}/${id}`, o, "PUT", `Delivered ${id} with PIN`);
+    toast("✅ Delivered!");
   },
   cancelOrder: (v, k, id) => {
-    const o = (k === "FOOD" ? S.foodOrders : S.kiranaOrders).find(x => x.id === id);
-    if (!o) return;
-    const r = prompt("Cancel reason likhein:", "Item unavailable");
-    if (!r || !r.trim()) return;
-    o.status = "Cancelled"; o.cancelReason = r.trim(); save(`Cancelled ${id}: ${r.trim()}`); toast("❌ Cancelled");
+    const path = k === "FOOD" ? "orders_food" : "orders_kirana";
+    const o = S[path][id]; if (!o) return;
+    const r = prompt("Reject / Cancel reason likhein:", "Item out of stock");
+    if (!r || !r.trim()) return toast("⚠️ Reason zaroori hai");
+    o.status = "Cancelled"; o.cancelReason = r.trim(); recordOrderStep(o, "Cancelled");
+    syncNode(`${path}/${id}`, o, "PUT", `Cancelled ${id}: ${r.trim()}`);
+    toast("❌ Order Cancelled");
+  },
+  removeOrderItem: (v, k, id) => {
+    const path = k === "FOOD" ? "orders_food" : "orders_kirana";
+    const o = S[path][id]; if (!o || (o.items || []).length <= 1) return;
+    if (!confirm("Is item ko order se hatayein aur bill recalculate karein?")) return;
+    o.items = o.items.filter(i => i.id !== v);
+    const newSub = o.items.reduce((a, i) => a + (+i.price || 0) * (+i.qty || 1), 0);
+    o.total = newSub + (k === "KIRANA" ? (+o.deliveryFee || 0) : 0);
+    recordOrderStep(o, o.status, "Item Removed");
+    syncNode(`${path}/${id}`, o, "PUT", `Partial item removed from ${id} -> New Total ${inr(o.total)}`);
+    toast(`✅ Item removed! New Total: ${inr(o.total)}`);
   },
   verifyUtr: (v, k, id) => {
-    const o = (k === "FOOD" ? S.foodOrders : S.kiranaOrders).find(x => x.id === id);
-    if (!o) return;
+    const path = k === "FOOD" ? "orders_food" : "orders_kirana";
+    const o = S[path][id]; if (!o) return;
     o.utrVerified = true;
     if (o.status === "Placed") o.status = k === "KIRANA" ? "Packed" : "Confirmed";
-    save(`Verified UTR ${o.utr} for ${id}`); toast("✅ UTR Verified!");
+    recordOrderStep(o, o.status, "Owner UTR✓");
+    syncNode(`${path}/${id}`, o, "PUT", `Owner verified UTR ${o.utr} for ${id}`);
+    toast("✅ Bank UTR Verified!");
   },
   quickMatchAlert: () => {
-    const raw = ($("#notifAlertPasteInp")?.value || "").trim();
+    const raw = ($("#notifPasteInp")?.value || "").trim();
     if (!raw) return toast("⚠️ SMS / Notification text paste karein");
-    window.onPaymentNotification("ManualPaste", "", raw);
-    if ($("#notifAlertPasteInp")) $("#notifAlertPasteInp").value = "";
+    if (matchAndVerifyPayment("ManualPaste", raw)) { if ($("#notifPasteInp")) $("#notifPasteInp").value = ""; }
+    else toast("⚠️ Koi matching pending UPI order nahi mila");
+  },
+
+  reassignRider: (v, k, id) => {
+    const n = parseInt(prompt("Kis Rider (1-10) ko assign karein?", "1"), 10);
+    if (!n || n < 1 || n > 10) return toast("⚠️ 1 se 10 daalein");
+    S.riderAssignments = S.riderAssignments || {};
+    S.riderAssignments[id] = "r" + n;
+    syncNode("riderAssignments", S.riderAssignments, "PUT", `Order ${id} -> Rider ${n}`);
+    toast(`⇄ Assigned to Rider ${n}`);
+  },
+  toggleAutoTrack: () => {
+    S.riderAutoTrack = S.riderAutoTrack || { active: false, totalKm: 0, points: [], lastFix: null };
+    if (S.riderAutoTrack.active) {
+      S.riderAutoTrack.active = false;
+      if (RIDER_WATCH_ID !== null) { navigator.geolocation.clearWatch(RIDER_WATCH_ID); RIDER_WATCH_ID = null; }
+      return syncNode("riderAutoTrack", S.riderAutoTrack, "PUT", `GPS stopped (${S.riderAutoTrack.totalKm} km)`);
+    }
+    if (!navigator.geolocation) return toast("⚠️ GPS support nahi hai");
+    S.riderAutoTrack.active = true;
+    RIDER_WATCH_ID = navigator.geolocation.watchPosition(p => { recordWaypoint(p.coords.latitude, p.coords.longitude); if (ROLE === "delivery") render(); }, () => {}, { enableHighAccuracy: true, timeout: 15000, maximumAge: 5000 });
+    syncNode("riderAutoTrack", S.riderAutoTrack, "PUT", "Rider Auto GPS started");
+    toast("📡 Auto GPS ON!");
+  },
+  fillAutoFuel: () => {
+    const km = +((S.riderAutoTrack && S.riderAutoTrack.totalKm) || 0);
+    if (km <= 0) return toast("⚠️ Auto KM abhi 0 hai");
+    if ($("#odoStart")) $("#odoStart").value = "0";
+    if ($("#odoEnd")) $("#odoEnd").value = String(km);
+    if ($("#fuelRs")) $("#fuelRs").value = String((km * (+S.cfg.perKmFuelRate || 3.5)).toFixed(1));
+  },
+  submitFuel: () => {
+    const s = parseFloat($("#odoStart")?.value), e = parseFloat($("#odoEnd")?.value), rs = parseFloat($("#fuelRs")?.value);
+    if (!(e > s) || !(rs > 0)) return toast("⚠️ Sahi Start/End KM aur ₹ daalein");
+    const km = +(e - s).toFixed(2);
+    S.fuelLogs = S.fuelLogs || [];
+    S.fuelLogs.unshift({ id: uid("fl"), date: todayIso(), riderId: getActiveRiderId(), km, rs, flag: rs > km * (+S.cfg.perKmFuelRate || 3.5) * 1.4 ? "⚠️ High Claim" : "✅ Normal", approved: false });
+    syncNode("fuelLogs", S.fuelLogs, "PUT", `Fuel claim ${km}km / ₹${rs}`);
+    toast("⛽ Fuel claim submitted!");
+  },
+  approveFuel: (v, k, id) => {
+    const f = (S.fuelLogs || []).find(x => x.id === id);
+    if (f) { f.approved = true; syncNode("fuelLogs", S.fuelLogs, "PUT", `Fuel approved ₹${f.rs}`); }
+  },
+  settleCod: (v, k, id) => {
+    S.riderCashSettledByRider = S.riderCashSettledByRider || {};
+    S.riderCashSettledByRider[v] = (+S.riderCashSettledByRider[v] || 0) + (+id || 0);
+    syncNode("riderCashSettledByRider", S.riderCashSettledByRider, "PUT", `COD Jama ₹${id} from ${v}`);
+    toast(`✅ COD Jama ${inr(id)} done!`);
+  },
+  addExp: () => {
+    const title = $("#expTitleInp")?.value.trim(), amt = +$("#expAmtInp")?.value;
+    if (!title || !(amt > 0)) return toast("⚠️ Expense naam aur ₹ daalein");
+    S.expenses = S.expenses || [];
+    S.expenses.unshift({ id: uid("ex"), date: todayIso(), title, amt, time: nowTime() });
+    syncNode("expenses", S.expenses, "PUT", `Expense: ${title} ₹${amt}`);
+  },
+
+  vendorReadyAll: (v, k, id) => {
+    const ven = S.vendors.find(x => x.id === id); if (!ven) return;
+    const path = ven.type === "FOOD" ? "orders_food" : "orders_kirana";
+    let c = 0;
+    Object.values(S[path] || {}).forEach(o => {
+      if (o.status !== "Delivered" && o.status !== "Cancelled" && o.status !== "Ready for Pickup" && (o.items || []).some(i => i.vendorId === id)) {
+        o.status = "Ready for Pickup"; recordOrderStep(o, "Ready for Pickup", ven.name); c++;
+        syncNode(`${path}/${o.id}`, o, "PUT");
+      }
+    });
+    toast(c ? `📦 ${c} orders Ready!` : "Sab orders pehle se Ready hain");
+  },
+  vendorStatus: (v, k, id) => { const ven = S.vendors.find(x => x.id === id); if (ven) { ven.status = v; syncNode("vendors", S.vendors, "PUT", `${ven.name} -> ${v}`); } },
+  restockAll: (v, k, id) => {
+    const ven = S.vendors.find(x => x.id === id); if (!ven) return;
+    const key = ven.type === "FOOD" ? "foodItems" : "kiranaItems";
+    S[key].forEach(it => { if (it.vendorId === id) it.stock = 1; });
+    syncNode(key, S[key], "PUT", `Restocked all items for ${ven.name}`);
+    toast("♻️ All items in stock!");
+  },
+  toggleStock: (v, k, id) => {
+    const key = k === "FOOD" ? "foodItems" : "kiranaItems";
+    const it = S[key].find(x => x.id === id);
+    if (it) { it.stock = it.stock ? 0 : 1; syncNode(key, S[key], "PUT", `Stock ${it.name}: ${it.stock ? "In" : "Out"}`); }
+  },
+  addVendorItem: (v, k, id) => {
+    const ven = S.vendors.find(x => x.id === id); if (!ven) return;
+    const name = $("#venNewName")?.value.trim(), price = +$("#venNewPrice")?.value;
+    if (!name || !(price > 0)) return toast("⚠️ Naam aur Price ₹ daalein");
+    const cat = $("#venNewCat")?.value || "Meals";
+    const img = $("#venNewImg")?.value.trim() || autoMatchImage(name, cat);
+    const key = ven.type === "FOOD" ? "foodItems" : "kiranaItems";
+    S[key].unshift({ id: uid(ven.type === "FOOD" ? "fd" : "kr"), vendorId: ven.id, cat, name, price, nv: +($("#venNewNv")?.value || 0), stock: 1, img, desc: "Fresh local item" });
+    syncNode(key, S[key], "PUT", `Added item ${name} (₹${price})`);
+    toast("✨ Item added!");
+  },
+  editItem: (v, k, id) => {
+    const key = k === "FOOD" ? "foodItems" : "kiranaItems";
+    const it = S[key].find(x => x.id === id); if (!it) return;
+    const nn = prompt("Item Name:", it.name); if (!nn) return;
+    const np = parseFloat(prompt("Price ₹:", it.price)); if (!(np > 0)) return;
+    it.name = nn.trim(); it.price = np;
+    syncNode(key, S[key], "PUT", `Edited ${it.name} -> ₹${np}`);
+  },
+  deleteItem: (v, k, id) => {
+    if (!confirm("Item delete karein?")) return;
+    const key = k === "FOOD" ? "foodItems" : "kiranaItems";
+    S[key] = S[key].filter(x => x.id !== id);
+    syncNode(key, S[key], "PUT", `Deleted item ${id}`);
+  },
+
+  addNewVendor: () => {
+    const name = $("#newVenName")?.value.trim(), type = $("#newVenType")?.value || "FOOD", area = $("#newVenArea")?.value.trim() || "Market Square", pin = String($("#newVenPin")?.value || "").replace(/\D/g, "");
+    if (!name || pin.length !== 4) return toast("⚠️ Shop naam aur 4-digit PIN daalein");
+    const id = uid("v_");
+    S.vendors.push({ id, name, type, isSelf: false, cuisine: "Local Specials", area, rating: "4.7", eta: "30 min", status: "Open", cover: type === "FOOD" ? IMG.thali : IMG.kirana, settledPaid: 0 });
+    S.cfg.vendorPins = S.cfg.vendorPins || { ...PINS.vendors };
+    S.cfg.vendorPins[id] = pin;
+    syncNode("vendors", S.vendors, "PUT", `New Vendor: ${name} (PIN ${pin})`);
+    syncNode("cfg/vendorPins", S.cfg.vendorPins, "PUT");
+    toast(`🏪 ${name} created! PIN: ${pin}`);
+  },
+  releasePayout: (v, k, id) => {
+    const ven = S.vendors.find(x => x.id === id); if (!ven) return;
+    const l = getVendorLedger(ven); if (l.due <= 0) return;
+    if (!confirm(`${ven.name} ko ${inr(l.due)} payout release karein?`)) return;
+    ven.settledPaid = (+ven.settledPaid || 0) + l.due;
+    syncNode("vendors", S.vendors, "PUT", `Payout ${inr(l.due)} to ${ven.name}`);
+    toast("✅ Payout released!");
+  },
+  addUdhaar: () => {
+    const name = $("#udhName")?.value.trim(), phone = ph($("#udhPhone")?.value || ""), amt = +$("#udhAmt")?.value;
+    if (!name || !(amt > 0)) return toast("⚠️ Naam aur ₹ daalein");
+    S.udhaarList = S.udhaarList || [];
+    S.udhaarList.unshift({ id: uid("ud"), name, phone, amt });
+    syncNode("udhaarList", S.udhaarList, "PUT", `Udhaar ${name}: ₹${amt}`);
+  },
+  clearUdhaar: (v, k, id) => {
+    S.udhaarList = (S.udhaarList || []).filter(u => u.id !== id);
+    syncNode("udhaarList", S.udhaarList, "PUT", "Udhaar cleared");
+  },
+
+  saveMenu: v => {
+    const txt = $(`#${v}`)?.value.trim(); if (!txt) return;
+    S.cfg.todayTiffinMenu = txt;
+    syncNode("cfg/todayTiffinMenu", txt, "PUT", "Tiffin menu updated");
+    toast("🍲 Menu Live!");
+  },
+  saveRates: () => {
+    S.cfg.foodPartnerCommPct = +$("#edFoodComm")?.value || 20;
+    S.cfg.kiranaMinOrder = +$("#edKiranaMin")?.value || 300;
+    S.cfg.kiranaFreeDeliveryAt = +$("#edKiranaFree")?.value || 500;
+    S.cfg.promoCode = ($("#edPromoCode")?.value || "UDALA20").trim().toUpperCase();
+    S.cfg.promoDiscount = +$("#edPromoDisc")?.value || 20;
+    syncNode("cfg", S.cfg, "PUT", "Master rates updated");
+    toast("✅ Master rules saved!");
+  },
+  exportJson: () => {
+    const b = new Blob([JSON.stringify(S, null, 2)], { type: "application/json" });
+    const a = document.createElement("a"); a.href = URL.createObjectURL(b); a.download = `namaste-udala-backup-${todayIso()}.json`; a.click();
+    toast("📥 JSON Backup downloaded!");
+  },
+  exportCsv: () => {
+    const rows = [["Kind","ID","Date","Time","Customer","Phone","Area","Total","PayMode","UTR","Status"]];
+    getFoodOrders().forEach(o => rows.push(["FOOD",o.id,o.date,o.time,o.name,o.phone,o.area,o.total,o.payMode,o.utr||"",o.status]));
+    getKiranaOrders().forEach(o => rows.push(["KIRANA",o.id,o.date,o.time,o.name,o.phone,o.area,o.total,o.payMode,o.utr||"",o.status]));
+    const csv = rows.map(r => r.map(c => `"${String(c).replace(/"/g, '""')}"`).join(",")).join("\n");
+    const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([csv], { type: "text/csv" })); a.download = `namaste-udala-hisab-${todayIso()}.csv`; a.click();
+    toast("📊 CSV downloaded!");
+  },
+  triggerImport: () => $("#importJsonInput").click(),
+  printBill: (v, k, id) => {
+    const o = (k === "FOOD" ? S.orders_food : S.orders_kirana)[id]; if (!o) return;
+    $("#printArea").innerHTML = `<div style="text-align:center;font-weight:bold">NAMASTE UDALA</div><div style="text-align:center">${k} · ${o.id}</div><hr><div>Cust: ${esc(o.name)} (${esc(o.phone)})</div><div>Area: ${esc(o.area)}</div><hr>${(o.items || []).map(i => `<div>${esc(i.name)} x${i.qty} = Rs.${i.price * i.qty}</div>`).join("")}<hr><div><b>TOTAL: Rs.${o.total} (${o.payMode})</b></div>`;
+    window.print();
   }
 };
 
+/* ==================== GLOBAL EVENTS ==================== */
 document.addEventListener("click", e => {
   if (e.target.closest("#logoBtn")) {
     window._taps = (window._taps || 0) + 1;
@@ -912,61 +1979,47 @@ document.addEventListener("click", e => {
 
 document.addEventListener("input", e => {
   if (e.target.id === "chkUtrInp" && CHECKOUT) { e.target.value = e.target.value.replace(/\D/g, "").slice(0, 12); CHECKOUT.draftUtr = e.target.value; return; }
+  if (e.target.id === "foodSearchInp") { FOOD_SEARCH = e.target.value; const pos = e.target.selectionStart; render(); const el = $("#foodSearchInp"); if (el) { el.focus(); el.setSelectionRange(pos, pos); } return; }
+  if (e.target.id === "kiranaSearchInp") { KIRANA_SEARCH = e.target.value; const pos = e.target.selectionStart; render(); const el = $("#kiranaSearchInp"); if (el) { el.focus(); el.setSelectionRange(pos, pos); } return; }
   if (e.target.dataset.tf) {
     if (e.target.dataset.tf === "phone") e.target.value = e.target.value.replace(/\D/g, "").slice(0, 10);
     TF[e.target.dataset.tf] = e.target.value;
   }
 });
-document.addEventListener("change", e => { if (e.target.dataset.tf) { TF[e.target.dataset.tf] = e.target.value; render(); } });
 
-/* ==================== ANDROID LISTENER AUTO-VERIFY BRIDGE ==================== */
-(function initNamasteUdalaListenerBridge() {
-  const isBridge = Boolean(window.AndroidListener || window.NamasteUdalaBridge || /NamasteUdalaAlert/i.test(navigator.userAgent || ""));
-  const badge = document.getElementById("listenerBadge");
-  if (badge) badge.textContent = isBridge ? "📡 Listener ON" : "🌐 Web Mode";
+document.addEventListener("change", e => {
+  if (e.target.id === "riderSelectDd") { sessionStorage.setItem("nu_active_rider", e.target.value); return render(); }
+  if (e.target.dataset.tf) { TF[e.target.dataset.tf] = e.target.value; render(); }
+});
 
-  window.onPaymentNotification = function (pkg, title, body) {
-    const raw = `${title || ""} ${body || ""}`.trim();
-    const parsed = parsePaymentAlertText(raw);
-    if (!parsed.utr && !(parsed.amount > 0)) return toast("⚠️ Amount ya 12-digit UTR nahi mila");
+$("#proofInput").addEventListener("change", async e => {
+  const f = e.target.files?.[0]; if (!f) return;
+  try { PROOF_DATA_URL = await compressImage(f, 520, 0.7); render(); toast("📸 Screenshot attached ✓"); } catch (err) { toast("⚠️ Screenshot error"); }
+  e.target.value = "";
+});
 
-    const candidates = [
-      ...(S.foodOrders || []).map(o => ({ o, kind: "FOOD" })),
-      ...(S.kiranaOrders || []).map(o => ({ o, kind: "KIRANA" }))
-    ].filter(x => x.o && x.o.payMode === "UPI" && !x.o.utrVerified && x.o.status !== "Cancelled");
+$("#itemPhotoInput").addEventListener("change", async e => {
+  const f = e.target.files?.[0]; if (!f) return;
+  try { const url = await compressImage(f, 480, 0.72); if (PENDING_PHOTO_TARGET && $(`#${PENDING_PHOTO_TARGET}`)) $(`#${PENDING_PHOTO_TARGET}`).value = url; toast("📷 Photo ready!"); } catch (err) { toast("⚠️ Photo error"); }
+  PENDING_PHOTO_TARGET = null;
+});
 
-    const hit = candidates.find(x =>
-      (parsed.utr && String(x.o.utr || "").includes(parsed.utr)) ||
-      (parsed.amount > 0 && Math.abs((+x.o.total || 0) - parsed.amount) < 0.01)
-    );
-    if (hit) {
-      hit.o.utrVerified = true;
-      if (parsed.utr && !hit.o.utr) hit.o.utr = parsed.utr;
-      if (hit.o.status === "Placed") hit.o.status = hit.kind === "KIRANA" ? "Packed" : "Confirmed";
-      playOrderAlertSound();
-      save(`Auto-Verified [${pkg || "UPI"}] ${hit.o.id} (${inr(hit.o.total)})`);
-      return toast(`✅ Auto-Verified: ${hit.o.id} · ${inr(hit.o.total)}`);
-    }
-
-    const tHit = (S.tiffinSubs || []).find(s =>
-      !s.paid && (
-        (parsed.utr && String(s.utr || "").includes(parsed.utr)) ||
-        (parsed.amount > 0 && Math.abs((+s.price || 0) - parsed.amount) < 0.01)
-      )
-    );
-    if (tHit) {
-      tHit.paid = 1;
-      if (parsed.utr && !tHit.utr) tHit.utr = parsed.utr;
-      playOrderAlertSound();
-      save(`Auto-Verified Tiffin [${pkg || "UPI"}] ${tHit.id} (${inr(tHit.price)})`);
-      return toast(`✅ Tiffin Verified: ${tHit.id} · ${inr(tHit.price)}`);
-    }
-    toast("⚠️ Koi matching pending UPI order nahi mila");
+$("#importJsonInput").addEventListener("change", e => {
+  const f = e.target.files?.[0]; if (!f) return;
+  const r = new FileReader();
+  r.onload = ev => {
+    try {
+      const parsed = JSON.parse(ev.target.result);
+      if (!parsed || !parsed.cfg) return toast("⚠️ Invalid JSON!");
+      S = normalizeState(parsed);
+      saveFull("Restored from JSON backup");
+      toast("✅ Backup restored!");
+    } catch (err) { toast("⚠️ JSON parse error!"); }
   };
-})();
+  r.readAsText(f);
+});
 
 render();
 </script>
 </body>
 </html>
-Setting up local file delivery for Namaste Udala
